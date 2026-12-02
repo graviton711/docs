@@ -52,7 +52,7 @@ const result = await client.run(['uname', '-a'], { source: 'dev' });
 console.log(result.exitCode, result.stdoutText);
 ```
 
-This clones `dev`, runs the command, and deletes the clone, as [`osmates run`](clone.md#run-one-command-in-a-temporary-clone) does. The [Python](../../sdk/python/README.md) and [TypeScript](../../sdk/typescript/README.md) READMEs list every method.
+This clones `dev`, runs the command, and deletes the clone, as [`osmates run`](clone.md#run-one-command-in-a-temporary-clone) does. The [Python](https://github.com/osmates/osmates/blob/main/sdk/python/README.md) and [TypeScript](https://github.com/osmates/osmates/blob/main/sdk/typescript/README.md) READMEs list every method.
 
 ## Allow your program
 
@@ -97,4 +97,4 @@ Close the driver when the task ends. Until then, other agents can't drive the ma
 
 ## Run benchmarks
 
-The Python SDK has a provider for OSWorld and an environment for Harbor. By default, each task runs in a clone that's deleted afterwards. The [Python SDK's README](../../sdk/python/README.md) has the setup. Harbor's Compose tasks aren't supported.
+The Python SDK has a provider for OSWorld and an environment for Harbor. By default, each task runs in a clone that's deleted afterwards. The [Python SDK's README](https://github.com/osmates/osmates/blob/main/sdk/python/README.md) has the setup. Harbor's Compose tasks aren't supported.

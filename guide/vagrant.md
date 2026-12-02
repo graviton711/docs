@@ -46,7 +46,7 @@ config.vm.provider :osmates do |osmates|
 end
 ```
 
-The [plugin's README](../../integrations/vagrant/README.md) lists every setting. To wait when your edition runs no more machines at once, set `osmates.queue = true`.
+The [plugin's README](https://github.com/osmates/osmates/blob/main/integrations/vagrant/README.md) lists every setting. To wait when your edition runs no more machines at once, set `osmates.queue = true`.
 
 ## Reach macOS and Windows guests
 
@@ -79,7 +79,7 @@ vagrant box add --name web web.box
 
 The first `vagrant up` from that box imports the disk as a template, and later machines clone it. `vagrant box remove` leaves that template in the library, so delete it with `osmates vm delete`.
 
-A disk box suits Linux. For Windows and macOS, use a box that names a template, as the [plugin's README](../../integrations/vagrant/README.md) shows. That template must exist on each Mac that uses the box.
+A disk box suits Linux. For Windows and macOS, use a box that names a template, as the [plugin's README](https://github.com/osmates/osmates/blob/main/integrations/vagrant/README.md) shows. That template must exist on each Mac that uses the box.
 
 ## Limits
 
