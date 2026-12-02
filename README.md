@@ -1,0 +1,37 @@
+# OSMates docs
+
+The OSMates user guide, which osmates.com publishes at [osmates.com/docs](https://osmates.com/docs). The app is
+[osmates/osmates](https://github.com/osmates/osmates).
+
+## Write a page
+
+1. Read [STYLE.md](STYLE.md).
+2. Add `guide/<page>.md`: a `#` title, a blank line, then one sentence that says what the page covers.
+3. List the page once in `guide/navigation.json`.
+4. Put screenshots in `images/` as a pair, `<name>.png` and `<name>-dark.png`, and link the light one as
+   `../images/<name>.png`.
+
+## Check a page
+
+The checks need Node 26 and lychee (`brew install lychee`):
+
+```sh
+npm run check
+```
+
+| Script | Checks |
+| --- | --- |
+| `check:guide` | Navigation, page shape, raw HTML, `osmates` commands, MCP tool names, osmates.com links, the clients in `agents.md`, and `requirements.md`, against `reference/` |
+| `check:style` | The words and characters [STYLE.md](STYLE.md) rules out |
+| `check:links` | Links between pages, their anchors, and images, offline |
+| `test` | The guide check's own tests |
+
+## Update the reference
+
+`reference/` is a copy of the app's `docs/reference` at the commit `reference/reference.lock.json` names. To copy it
+again from the app's `main` on GitHub, or from a local checkout:
+
+```sh
+npm run update-reference
+npm run update-reference -- --app ../osmates --commit <commit>
+```
