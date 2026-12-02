@@ -69,4 +69,4 @@ osmates status
 
 [Revert the machine to its snapshot from before the update](snapshots.md#recover-after-an-osmates-update).
 
-Every release after the first ends its notes with an Earlier version section, which links the release before it on downloads.osmates.com. To return to that version, follow [Go back to an earlier version](snapshots.md#go-back-to-an-earlier-version).
+To return to the version you had, see [Go back to an earlier version](snapshots.md#go-back-to-an-earlier-version).

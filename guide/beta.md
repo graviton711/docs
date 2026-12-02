@@ -5,8 +5,9 @@ During the private beta, you get OSMates through an invite, and updates come in 
 ## Accept the invite
 
 1. In the invite email, click **Join the beta**. The link works once, within 14 days.
-2. Click **Continue with Discord**, then click **Authorize** in Discord. You join the server with the OSMates Beta role, and [osmates.com/beta](https://osmates.com/beta) opens.
-3. Click **Download** to get `OSMates-<version>.dmg`.
+2. Click **Continue with Discord**.
+3. In Discord, click **Authorize**. You join the server with the OSMates Beta role, and [osmates.com/beta](https://osmates.com/beta) opens.
+4. Click **Download** to get `OSMates-<version>.dmg`.
 
 If the page shows **Accept the rules in Discord** instead, click **Open Discord** and accept the server's rules there. Then click **Check again**.
 
@@ -18,9 +19,9 @@ Updates come in OSMates by themselves, with nothing to connect. A beta gets each
 
 ## If you have OSMates 0.1.0
 
-OSMates 0.1.0 gets updates without a Discord connection. Don't click **Connect** in **Updates** settings or the welcome window, since its page no longer exists.
+OSMates 0.1.0 gets updates without a Discord connection. Don't click **Connect** in **Updates** settings or the welcome window: the page it opens is gone.
 
-On a Mac you connected, Beta Updates can say "Can't check your beta access right now." Updates still come, and the next version removes Beta Updates.
+On a Mac you connected, Beta Updates can say "Can't check your beta access right now." Updates still come. The next version removes Beta Updates.
 
 ## Talk to the team
 

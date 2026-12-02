@@ -6,7 +6,7 @@ Requires macOS 27 or later on a Mac with Apple silicon.
 
 ## Download OSMates
 
-During the beta, download OSMates from [osmates.com/beta](https://osmates.com/beta) once you've [accepted your invite](beta.md#accept-the-invite). Click **Sign in with Discord** if the page shows it, then click **Download**.
+During the beta, download OSMates from [osmates.com/beta](https://osmates.com/beta) once you've [accepted your invite](beta.md#accept-the-invite). If you see **Sign in with Discord**, click it, then click **Download**.
 
 The disk image is named `OSMates-<version>.dmg`. Later versions come in the app, as [Update OSMates](update.md) explains.
 

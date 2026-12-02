@@ -1,6 +1,6 @@
 # Report a problem
 
-Where to tell the OSMates team about a problem, and how to send its logs without sharing them.
+Tell the OSMates team about a problem, and send its logs privately.
 
 ## Check the known issues
 
@@ -11,7 +11,7 @@ Look for your symptom in [Fix a known problem](known-issues.md) and [What isn't 
 During the beta, problems go to the `#osmates-feedback` forum on Discord, in the channels your invite gave you.
 
 1. In Discord, open `#osmates-feedback`.
-2. Start a new post for one problem. Report each other problem in a post of its own.
+2. Start a new post, one per problem.
 3. Pick a tag, then fill in the template from the forum's guidelines.
 
 Crash reports reach the team without a post once you turn on [Send crash reports](diagnostics.md#send-crash-reports-and-usage-statistics).
