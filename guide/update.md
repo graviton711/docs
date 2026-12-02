@@ -1,14 +1,34 @@
 # Update OSMates
 
-Get new versions of OSMates and choose what happens to machines that are running.
+Get new versions of OSMates, choose whether betas come too, and finish an update while machines run.
 
 ## Check for updates
 
-Choose **OSMates > Check for Updates**. During the beta, updates need a [connected beta account](beta.md#connect-your-beta-account).
+Choose **OSMates > Check for Updates**. If a newer version is out, OSMates shows its release notes. Click **Install Update** to get it.
 
-To change automatic checks and downloads, choose **OSMates > Settings**, then click **Updates**.
+Updates come from downloads.osmates.com. Only official builds check for updates, and a build made from source never does.
 
-Only official builds check for updates. A build made from source never does.
+A Mac with Pro gets only the releases its year of updates covers. See [After Pro's year of updates](editions.md#after-pros-year-of-updates).
+
+## Change automatic updates
+
+Choose **OSMates > Settings**, then click **Updates**.
+
+| Switch | Default | When on |
+|---|---|---|
+| Check for updates automatically | On once the welcome window opens | OSMates checks once a day |
+| Download and install updates automatically | Off | OSMates downloads an update and installs it when you quit |
+
+To check now, click **Check Now**. Last checked shows when the last check ran.
+
+## Choose beta versions
+
+Betas come before a release, to try what it changes. Include beta versions is on in a beta of OSMates and off in a release, until you change it.
+
+1. Choose **OSMates > Settings**, then click **Updates**.
+2. Turn **Include beta versions** on or off.
+
+With it off, a beta gets no update until a newer release comes out.
 
 ## Finish an update with machines running
 
@@ -49,4 +69,4 @@ osmates status
 
 [Revert the machine to its snapshot from before the update](snapshots.md#recover-after-an-osmates-update).
 
-To return to the version you had, see [Go back to an earlier version](snapshots.md#go-back-to-an-earlier-version).
+Every release after the first ends its notes with an Earlier version section, which links the release before it on downloads.osmates.com. To return to that version, follow [Go back to an earlier version](snapshots.md#go-back-to-an-earlier-version).

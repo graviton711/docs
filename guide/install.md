@@ -1,12 +1,14 @@
 # Install OSMates
 
-Install the app, start its background service, and add the `osmates` command to Terminal.
+Download OSMates, start its background service, and add the `osmates` command to Terminal.
 
 Requires macOS 27 or later on a Mac with Apple silicon.
 
 ## Download OSMates
 
-During the beta, download `OSMates-<version>.dmg` through your [beta invite](beta.md#accept-the-invite).
+During the beta, download OSMates from [osmates.com/beta](https://osmates.com/beta) once you've [accepted your invite](beta.md#accept-the-invite). Click **Sign in with Discord** if the page shows it, then click **Download**.
+
+The disk image is named `OSMates-<version>.dmg`. Later versions come in the app, as [Update OSMates](update.md) explains.
 
 ## Open OSMates the first time
 
@@ -46,10 +48,6 @@ To install the command for every account on this Mac instead:
 ```sh
 sudo mkdir -p /usr/local/bin && sudo ln -sfn /Applications/OSMates.app/Contents/Helpers/osmates /usr/local/bin/osmates
 ```
-
-## Connect your beta account
-
-During the beta, updates come only to a Mac connected with your Discord account. See [Join the beta](beta.md#connect-your-beta-account).
 
 ## Uninstall OSMates
 

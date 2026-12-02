@@ -1,8 +1,8 @@
-# Report a problem
+# Collect diagnostics
 
-A diagnostics archive holds the logs a problem report needs, and OSMates sends crash reports only if you let it.
+Save the logs a problem report needs in one archive, and choose whether OSMates sends crash reports and usage statistics.
 
-During the beta, report problems as [Join the beta](beta.md) explains. Check [Fix a known problem](known-issues.md) first.
+To send the archive, see [Report a problem](report-a-problem.md).
 
 ## Collect diagnostics in the app
 
@@ -27,7 +27,7 @@ The file is named `OSMates-Diagnostics-<date>.zip` and never replaces an existin
 
 ## Check the archive before you send it
 
-Open the archive and read it. Send it privately, never in a post others can read.
+Open the archive and read it before you [send it privately](report-a-problem.md#send-diagnostics-privately).
 
 **Hide personal details** replaces your account, Mac, and machine names, your folders, and public addresses. Tokens and passwords are always removed. A name OSMates doesn't know, such as one a guest writes in its own log, can remain.
 
