@@ -4,24 +4,12 @@
     "pages": ["index", "requirements", "install", "create-machine", "import-machine", "app", "update", "beta"]
   },
   {
-    "title": "Use machines",
-    "pages": ["window", "keyboard", "power", "settings", "shortcuts", "nested-virtualization"]
+    "title": "Machines",
+    "pages": ["window", "keyboard", "power", "settings", "shortcuts", "nested-virtualization", "storage", "volumes", "usb", "camera", "security-key"]
   },
   {
-    "title": "Disks and devices",
-    "pages": ["storage", "volumes", "usb", "camera", "security-key"]
-  },
-  {
-    "title": "Windows",
-    "pages": ["windows", "windows-use", "windows-guest-agent"]
-  },
-  {
-    "title": "Linux and FreeBSD",
-    "pages": ["linux", "linux-desktop", "linux-iso", "linux-use", "linux-graphics", "freebsd"]
-  },
-  {
-    "title": "macOS",
-    "pages": ["macos", "macos-xcode"]
+    "title": "Systems",
+    "pages": ["windows", "windows-use", "windows-guest-agent", "linux", "linux-desktop", "linux-iso", "linux-use", "linux-graphics", "freebsd", "macos", "macos-xcode"]
   },
   {
     "title": "Files and network",
