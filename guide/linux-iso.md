@@ -50,6 +50,10 @@ osmates vm start mine
 
 OSMates doesn't copy the ISO, so leave it where it is until you eject it. An ISO for x86_64 PCs is refused.
 
+The ISO must be on the same disk as the machine. An ISO on an external drive is refused: copy it to your Mac first, or [create the machine on that drive](volumes.md#put-a-machine-on-another-drive).
+
+Until the system is installed, the machine starts only from its ISO. A start without it fails and says why.
+
 ## Install the guest agent by hand
 
 A system from your own ISO, or an image without cloud-init, has no guest agent at first. Without it, you can't run programs, copy files, share folders, or forward ports, and `osmates ssh` can't find the machine.
