@@ -1,0 +1,17 @@
+{
+  "name": "osmates-docs",
+  "private": true,
+  "description": "The OSMates user guide, published at osmates.com/docs",
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "check": "npm run check:guide && npm run check:style && npm run check:links && npm test",
+    "check:guide": "node scripts/check-guide.ts",
+    "check:style": "bash scripts/check-style.sh --strict",
+    "check:links": "lychee --offline --include-fragments --no-progress '*.md' 'guide/*.md'",
+    "test": "node --test 'scripts/*.test.ts'",
+    "update-reference": "node scripts/update-reference.ts"
+  }
+}
