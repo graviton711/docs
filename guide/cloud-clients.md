@@ -25,7 +25,7 @@ For example, for every member's devices:
 
 ## Turn on Cloud Clients
 
-1. Choose **OSMates > Settings**, then click **Remote**.
+1. Choose **OSMates > Settings**, then click **Remote** in the sidebar.
 2. Under **Cloud Clients**, turn on **Let cloud clients connect**.
 3. Wait until **Status** says **Serving**.
 4. Click **Copy** beside **Connector URL**.

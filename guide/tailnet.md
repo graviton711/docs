@@ -9,7 +9,7 @@ From a phone or computer in your Tailscale tailnet, open this Mac's machines in 
 
 ## Turn on the tailnet browser
 
-1. Choose **OSMates > Settings**, then click **Remote**.
+1. Choose **OSMates > Settings**, then click **Remote** in the sidebar.
 2. Under **Tailnet Browser**, turn on **Let browsers in your tailnet sign in**.
 3. Wait until **Status** says **Serving**. The address appears below it.
 4. Click **Add a Passkey**.

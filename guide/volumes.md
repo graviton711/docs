@@ -48,7 +48,7 @@ The first time you use a removable drive, you see requests for OSMates and OSMat
 
 Restore images, disk images, and installers download once into `~/Library/Caches/OSMates/Images`.
 
-1. Choose **OSMates > Settings**, then click **General**.
+1. Choose **OSMates > Settings**, then click **Storage** in the sidebar.
 2. Under **Downloaded Images**, click **Change**.
 3. Choose an empty folder on an APFS drive, not in iCloud Drive or a shared folder, then click **Move Here**.
 
@@ -56,13 +56,13 @@ Restore images, disk images, and installers download once into `~/Library/Caches
 osmates settings image-cache move "/Volumes/Samsung T7/OSMates Images"
 ```
 
-To bring the images back, click **Use Default Folder**. While the drive is away, downloads go to your startup disk. General settings offer to move them once it's back. No machine can be created while images move.
+To bring the images back, click **Use Default Folder**. While the drive is away, downloads go to your startup disk. Storage settings offer to move them once it's back. No machine can be created while images move.
 
 ## Back up machines with Time Machine
 
 Time Machine skips machines unless you turn this on, because their disks are large and change while they run.
 
-1. Choose **OSMates > Settings**, then click **General**.
+1. Choose **OSMates > Settings**, then click **Storage** in the sidebar.
 2. Under **Backups**, turn on **Back up machines with Time Machine**.
 
 ```sh

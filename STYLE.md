@@ -65,8 +65,8 @@ How to write a page in `guide/`. `scripts/check-style.sh` finds what a search ca
 - Bold a label when the sentence tells the reader to act on it: where, "under **Updates**", and what, "click
   **Connect**". A label only mentioned stays plain. Copy its casing, and leave out a trailing ellipsis.
 - A menu path is one bold run, with `>` only between menu items: "Choose **File > New Machine**."
-- App settings: "Choose **OSMates > Settings**, then click **General**." Later in that section: "In **General**
-  settings, ...". A new section gives the whole path again.
+- App settings: "Choose **OSMates > Settings**, then click **General** in the sidebar." Later in that section: "In
+  **General** settings, ...". A new section gives the whole path again.
 - System Settings: "Choose **Apple menu > System Settings**, then click **General** in the sidebar."
 - Choose a menu item, click a button, and select an item in a list. Turn on a switch, and drag an item to a place.
 - Mac keys are spelled out, joined by hyphens, in Apple's order (Control, Option, Shift, Command): Command-N,

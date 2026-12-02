@@ -37,7 +37,7 @@ The machine's key signs in to administrator accounts only.
 
 ## Reach machines by name
 
-1. Choose **OSMates > Settings**, then click **Command Line**.
+1. Choose **OSMates > Settings**, then click **Command Line** in the sidebar.
 2. Turn on **ssh by Name**.
 
 Each machine then answers to `dev` and `dev.osmates` in `ssh`, `scp`, `rsync`, and editors. If a name clashes with your SSH configuration, only the `.osmates` name works. **Open in VS Code** needs this.

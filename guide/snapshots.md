@@ -53,7 +53,7 @@ Before a machine first starts on a new OSMates version, it saves a `Before OSMat
 ## Go back to an earlier version
 
 1. Read the Changed section of your version's release notes. It says whether older versions open the machines it started.
-2. Choose **OSMates > Settings**, then click **Updates**. Turn off **Download and install updates automatically**.
+2. Choose **OSMates > Settings**, then click **Updates** in the sidebar. Turn off **Download and install updates automatically**.
 3. Download the earlier version from the Earlier version section at the end of the same notes. During the beta, [osmates.com/beta](https://osmates.com/beta) shows the newest version's notes.
 4. Replace OSMates in Applications and open it. If machines are running, see [Update OSMates](update.md).
 5. Revert each machine to `Before OSMates <newer version>`, then start it.
