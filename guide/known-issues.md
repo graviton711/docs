@@ -1,6 +1,6 @@
 # Fix a known problem
 
-Find your symptom here and follow its workaround, or [report the problem](diagnostics.md) if it isn't listed.
+Find your symptom here and follow its workaround, or [report the problem](report-a-problem.md) if it isn't listed.
 
 The issues run in this order: macOS, Windows, Linux, devices and files, imported machines, network, agents, and other Macs.
 

@@ -37,7 +37,7 @@
   },
   {
     "title": "Troubleshooting",
-    "pages": ["known-issues", "diagnostics", "not-yet", "faq"]
+    "pages": ["known-issues", "report-a-problem", "diagnostics", "not-yet", "faq"]
   },
   {
     "title": "Reference",

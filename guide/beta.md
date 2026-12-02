@@ -1,32 +1,31 @@
 # Join the beta
 
-During the private beta, you get OSMates through an invite and connect your Discord account for updates.
+During the private beta, you get OSMates through an invite, and updates come in the app by themselves.
 
 ## Accept the invite
 
-1. Open the invite sent to your email.
-2. Sign in with Discord at [osmates.com/beta](https://osmates.com/beta). You need the OSMates Beta role and must accept the server's rules.
-3. Download `OSMates-<version>.dmg`.
+1. In the invite email, click **Join the beta**. The link works once, within 14 days.
+2. Click **Continue with Discord**.
+3. In Discord, click **Authorize**. You join the server with the OSMates Beta role, and [osmates.com/beta](https://osmates.com/beta) opens.
+4. Click **Download** to get `OSMates-<version>.dmg`.
 
-Then [open OSMates the first time](install.md#open-osmates-the-first-time).
+If the page shows **Accept the rules in Discord** instead, click **Open Discord** and accept the server's rules there. Then click **Check again**.
 
-## Connect your beta account
+Then [open OSMates the first time](install.md#open-osmates-the-first-time). To download OSMates again later, sign in with Discord at osmates.com/beta.
 
-Beta updates come only to a Mac connected with your Discord account. Until you connect, Check for Updates shows an error.
+## Get beta updates
 
-1. Choose **OSMates > Settings**, then click **Updates**.
-2. Under **Beta Updates**, click **Connect**.
-3. Sign in with Discord when the browser opens, then return to OSMates.
+Updates come in OSMates by themselves, with nothing to connect. A beta gets each beta after it, as [Choose beta versions](update.md#choose-beta-versions) explains.
 
-Beta Updates then shows Connected as and your Discord name. The welcome window has the same **Connect** button, under **Updates**.
+## If you have OSMates 0.1.0
 
-To remove this Mac from your account, click **Disconnect**. If your access ends or changes, Updates settings say what to do.
+OSMates 0.1.0 gets updates without a Discord connection. Don't click **Connect** in **Updates** settings or the welcome window: the page it opens is gone.
+
+On a Mac you connected, Beta Updates can say "Can't check your beta access right now." Updates still come. The next version removes Beta Updates.
 
 ## Talk to the team
 
-Report problems in the `#osmates-feedback` forum on Discord. Every tester can read the forum, so send a diagnostics archive privately, as the forum's post explains. To make the archive, see [Report a problem](diagnostics.md).
-
-Release notes are in `#osmates-releases`. Earlier versions are at [osmates.com/beta](https://osmates.com/beta).
+Report problems in the `#osmates-feedback` forum on Discord, as [Report a problem](report-a-problem.md) explains. Each new version is announced in `#osmates-releases`.
 
 ## Editions during the beta
 
