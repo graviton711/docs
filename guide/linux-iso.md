@@ -6,7 +6,7 @@ Ubuntu Server, Fedora Server, CentOS Stream, and openSUSE Leap install from thei
 
 1. Choose **File > New Machine**.
 2. Select a system from the table, then click **Continue**.
-3. Enter a name, then click **Create**. The installer runs without questions, and the machine stops when it's done.
+3. Enter a name, and a password under **Account** if you want one. Click **Create**. The installer runs without questions, and the machine stops when it's done.
 
 | New Machine | `--image` | Download | Packages from |
 |---|---|---|---|
@@ -22,7 +22,7 @@ osmates vm create srv --image ubuntu-26.04-server-iso --ssh-key ~/.ssh/id_ed2551
 osmates vm start srv --wait agent
 ```
 
-Each one installs a server without a display on the whole disk, with the same account as a [cloud image server](linux.md#create-a-server). Connect with `osmates ssh srv`.
+Each one installs a server without a display on the whole disk. Its account is a [cloud image server's](linux.md#create-a-server), with the [password](linux.md#give-the-account-a-password) you gave. Connect with `osmates ssh srv`.
 
 - OSMates checks each ISO against the checksum its vendor signed. CentOS signs none, so its checksum is read over HTTPS.
 - None takes user-data, and Secure Boot stays off.
