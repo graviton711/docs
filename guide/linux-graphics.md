@@ -24,6 +24,8 @@ At scale 2, the height must be even. Widths go in steps of 8, up to 4088 by 4095
 
 With 3D acceleration, programs draw on your Mac's GPU through Mesa's virgl driver. They get OpenGL ES 3.0 and desktop OpenGL 2.1. Linux 7.2 with Mesa 26.2.4 or later also gets Vulkan 1.4, through Mesa's Venus driver. Debian 13 has neither and stays on OpenGL.
 
+On Apple Virtualization, 3D acceleration needs macOS 27 or later on your Mac. On macOS 26, Linux desktops and Omarchy run on the basic display, and the switch stays off. A server on the OSMates engine gets 3D on either macOS.
+
 Debian 13 Desktop and Omarchy start with it on. For another machine with a display:
 
 1. Shut the machine down.

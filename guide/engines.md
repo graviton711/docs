@@ -20,15 +20,15 @@ Linux desktops, Omarchy, the image for agents, the server ISOs, disk images, and
 | Microphone switch takes effect | At once | At once | At the next start | At the next start | At once |
 | [Your Mac's camera](camera.md) | Yes | Yes | No | No | No |
 | [Security key](security-key.md) | Yes | Yes | No | No | No |
-| [USB devices](usb.md) | 8 USB 3 and 8 others at once | 8 USB 3 and 8 others at once | With a display, or after a restart | Yes | 8 USB 3 and 8 others at once |
+| [USB devices](usb.md), macOS 27 | 8 USB 3 and 8 others at once | 8 USB 3 and 8 others at once | With a display, or after a restart | Yes | 8 USB 3 and 8 others at once |
 | USB cameras, microphones, and Bluetooth adapters | Yes | Yes | Can be refused | Can be refused | Not tested |
 | Your Mac's battery | Yes | Yes | No | No | Yes |
 | Back and forward mouse buttons | Yes | Yes | No | No | Yes |
 | Processor Name setting | Yes | Yes | No | No | Yes |
-| Secure Boot | Always on | No | Yes, a setting | Not applicable | No |
+| Secure Boot | Always on | No | Yes, a setting, macOS 27 | Not applicable | No |
 | TPM 2.0 | Yes | No | No | No | No |
 | Rosetta for x86_64 programs | Not applicable | No | Yes, a setting | Not applicable | No |
-| 3D acceleration | No, drawn in software | Yes, with a display | Yes, with a display | Metal | No |
+| 3D acceleration | No, drawn in software | Yes, with a display | Yes, with a display, macOS 27 | Metal | No |
 | Suspend, and memory in snapshots | Yes | Yes, with 3D off | Yes, with 3D off | Yes | Yes |
 | Displays | 1 | Up to 4 | 1 | 1 | 1 |
 | Nested virtualization, M3 or later | Yes | Yes | Yes | No | No |
@@ -39,7 +39,7 @@ Linux desktops, Omarchy, the image for agents, the server ISOs, disk images, and
 | Files dragged to or from the window | Yes | No | No | Yes | No |
 | Shared folders | Yes | Yes | Yes | Yes | No |
 
-No machine can suspend or keep memory in a snapshot while a USB device from your Mac is attached. A Windows machine also can't on its basic display.
+A cell that says macOS 27 needs macOS 27 or later on your Mac. No machine can suspend or keep memory in a snapshot while a USB device from your Mac is attached. A Windows machine also can't on its basic display.
 
 ## Other differences
 

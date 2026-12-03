@@ -8,11 +8,11 @@ The issues run in this order: macOS, Windows, Linux, devices and files, imported
 
 An update inside a machine to macOS 14.8.9, 15.8, 15.8.1, or 26.7.x can break it. The screen stays black, or memory is capped at about 1.75 GB. The machine window and `osmates vm info` say when memory is capped.
 
-Apple fixed it for machines updated to 26.7.2 or 15.8.2 on a Mac with macOS 27.2 or later. A machine that was never updated can still break once.
+Apple fixed it for machines updated to 26.7.2 or 15.8.2 on a Mac with macOS 27.2 or later. A machine that was never updated can still break once. On a Mac with macOS 26, the fix doesn't apply, so the snapshot is the only way back.
 
 Workaround: update your Mac first, and keep a snapshot from before the machine's update.
 
-1. Update your Mac to macOS 27.2 or later.
+1. Update your Mac to macOS 27.2 or later, if it runs macOS 27.
 2. Update the machine with **Machine > Update macOS**, which saves a snapshot first. See [Update macOS inside a machine](macos.md#update-macos-inside-a-machine).
 3. If the update breaks the machine, revert to its `Before macOS <version>` snapshot.
 4. To use the version that breaks, install a new machine from its restore image.
