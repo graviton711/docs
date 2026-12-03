@@ -47,7 +47,7 @@ printf '%s' ':rosetta:M::\x7fELF\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00
 
 Debian 13 and Ubuntu 26.04 start with Secure Boot on, as does any image with a boot loader Microsoft signed in 2011. Fedora 44's loader has only Microsoft's 2023 signature, so Fedora 44 starts with Secure Boot off and can't start with it on. The OSMates engine has no Secure Boot.
 
-Secure Boot needs macOS 27 or later on your Mac. On macOS 26, every machine starts with it off, and one made with it on a Mac on 27 starts only once you turn it off.
+Secure Boot needs macOS 27 or later on your Mac. On macOS 26, new machines start with it off. A machine made with it on a Mac with macOS 27 starts only once you turn it off, and its firmware keeps checking signatures until the machine starts on a Mac with macOS 27 again.
 
 With it on, most distributions load only signed kernel modules, so DKMS modules you build don't load. To check the state, run `mokutil --sb-state` in the machine.
 
