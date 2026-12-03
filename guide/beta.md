@@ -1,6 +1,6 @@
 # Join the beta
 
-During the private beta, you get OSMates through an invite, and updates come in the app by themselves.
+During the private beta, you get OSMates through an invite or by buying Pro early access, and updates come in the app by themselves.
 
 ## Accept the invite
 
@@ -29,8 +29,10 @@ Report problems in the `#osmates-feedback` forum on Discord, as [Report a proble
 
 ## Editions during the beta
 
-Pro and Team aren't on sale yet. See [Choose an edition](editions.md).
+Pro is on sale as early access at [osmates.com/pricing](https://osmates.com/pricing). Buying needs no invite: the download is on your TablePro Account, as [Download OSMates](install.md#download-osmates) explains. Early access runs as Pro on every beta, and its [year of updates](editions.md#pros-year-of-updates) starts when 1.0 comes out.
 
-A copy with account sign-in follows your edition on every version, beta versions included. Until you [sign in](account.md), it runs Free.
+Testers run Free unless they buy early access. Team comes with OSMates 1.0.
 
-A copy without account sign-in, such as a build from source, runs everything before OSMates 1.0, and runs Free from 1.0.
+A beta can change how machines are stored. Its release notes then say which machines to make again.
+
+A copy with account sign-in follows your edition on every version, beta versions included. Until you [sign in](account.md), it runs Free. A copy without account sign-in, such as a build from source, runs everything before OSMates 1.0, and runs Free from 1.0.
