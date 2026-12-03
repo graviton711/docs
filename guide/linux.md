@@ -7,9 +7,10 @@ A Debian, Ubuntu, or Fedora server starts from its vendor's cloud image and has 
 1. Choose **File > New Machine**.
 2. Select **Debian 13 (trixie)**, **Ubuntu 26.04 LTS**, or **Fedora 44 Cloud**, then click **Continue**.
 3. Enter a name. Your public keys from `~/.ssh` are already selected under **Public Keys**.
-4. Click **Create**, then start the machine.
+4. Under **Account**, enter a password twice, or leave it empty.
+5. Click **Create**, then start the machine.
 
-The first machine from an image downloads it. The account has your Mac's user name, your SSH keys, and sudo without a password.
+The first machine from an image downloads it. The account has your Mac's user name, your SSH keys, sudo without a password, and the [password](#give-the-account-a-password) you gave, if any.
 
 To list the images, then create and start a server in Terminal:
 
@@ -20,6 +21,26 @@ osmates vm start dev --wait agent
 ```
 
 Add `--user` for another account name. Connect with `osmates ssh dev`, or [find its address](network.md#check-a-machines-network). For a desktop, see [Create a Linux desktop](linux-desktop.md), or [add a display](linux-use.md#add-a-display) to a server.
+
+## Give the account a password
+
+A password signs you in at the console and over SSH, and answers admin prompts. Your SSH keys work beside it, and sudo asks for no password. OSMates sends the guest a hash of the password and keeps neither. Without a password, the account signs in over SSH with keys only.
+
+To create a server with a password in Terminal, pipe it in:
+
+```sh
+printf '%s\n' "$PASSWORD" | osmates vm create dev --image debian-13 --password-stdin
+```
+
+A clone has its source's password once the source has started.
+
+To set or change the password in a machine, connect with `osmates ssh dev`, then run:
+
+```sh
+sudo passwd "$USER"
+```
+
+A clone of a machine created without a password locks a password set this way. Run `sudo passwd -u "$USER"` in the clone to unlock it.
 
 ## Set the language and keyboard
 

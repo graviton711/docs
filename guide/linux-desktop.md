@@ -18,39 +18,43 @@ OSMates checks each download against the vendor's checksum, and later machines r
 
 1. Choose **File > New Machine**.
 2. Select **Debian 13 Desktop**, **Omarchy**, or **Fedora Workstation 44 (ISO)**, then click **Continue**.
-3. Enter a name, then click **Create**.
-4. Start the machine when creation finishes.
+3. Enter a name. Under **Account**, enter the password twice.
+4. Click **Create**, then start the machine when creation finishes.
 
-To create and start a Debian desktop in Terminal:
+To create and start a Debian desktop in Terminal, pipe the password in:
 
 ```sh
-osmates vm create desk --image debian-13-desktop
+printf '%s\n' "$PASSWORD" | osmates vm create desk --image debian-13-desktop --password-stdin
 osmates vm start desk
 ```
 
-For a second desktop with the same setup, clone the first with `osmates vm clone desk desk-2`. The clone doesn't install the desktop again.
+OSMates sends the guest a hash of the password and keeps neither. For a second desktop with the same setup and password, clone the first with `osmates vm clone desk desk-2`. The clone doesn't install the desktop again.
 
 ## Sign in and out
 
-Each desktop signs in to your account at every start. The account has no password and uses sudo without one. Your SSH keys still work.
+Each desktop signs in to your account at every start, so AI agents find it ready. Your password unlocks the screen and answers admin prompts. It signs you in at the login screen, at the text console, and over SSH, beside your SSH keys. sudo asks for no password.
 
-On Debian 13 Desktop, **Log Out** and **Switch User** leave a login screen you can't pass. Shut the machine down and start it, or restart the login screen:
+On Debian 13 Desktop, **Log Out** and **Switch User** leave the login screen, where your password signs you in. Omarchy signs in again after you log out.
+
+## Lock the screen
+
+A desktop locks only when you lock it, and never sleeps. Your password unlocks it.
+
+| Desktop | Lock |
+|---|---|
+| Debian 13 Desktop | Ctrl+Alt+L |
+| Omarchy | Super+Ctrl+L |
+| Fedora Workstation | Super+L |
+
+## Turn on the lock screen of an older desktop
+
+A desktop whose creation didn't ask for a password has none, and its lock screen is off. Connect with `osmates ssh desk`, then set a password with `sudo passwd "$USER"`.
+
+On Debian 13 Desktop, install the screen locker, then log out and sign in:
 
 ```sh
-osmates vm exec desk -- systemctl restart lightdm
-```
-
-Omarchy signs in again after you log out.
-
-## Turn the lock screen back on
-
-The desktops never lock or sleep, since the account has no password. Set one with `passwd` first.
-
-On Debian 13 Desktop, run these as root in the guest. The first removes the pin that keeps screen lockers out, and the second turns sleep back on.
-
-```sh
-rm /etc/apt/preferences.d/osmates-desktop
-systemctl unmask sleep.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target
+sudo rm /etc/apt/preferences.d/osmates-desktop
+sudo apt-get install light-locker
 ```
 
 On Omarchy:
@@ -58,8 +62,6 @@ On Omarchy:
 1. Run `omarchy plugin enable omarchy.lock`.
 2. Remove the `hl.unbind("SUPER + CTRL + L")` line from `~/.config/hypr/bindings.lua`.
 3. Remove the `"system.lock"` entry from `~/.config/omarchy/extensions/omarchy-menu.jsonc`.
-4. In `~/.config/omarchy/shell.json`, set `idle.lock` to the idle seconds. Press Super+Ctrl+I to turn Stay Awake off.
-5. Run `sudo rm /etc/systemd/sleep.conf.d/omarchy-sleep-disabled.conf`, then the `systemctl unmask` line above with `sudo`.
 
 ## Work in Omarchy
 
