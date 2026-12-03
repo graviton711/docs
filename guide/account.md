@@ -8,13 +8,13 @@ Your plan is on your TablePro Account, at account.tablepro.app, the account Tabl
 
 ## Sign in
 
-After you buy Pro, sign in on each Mac you use it on, with the account you bought it on.
+After you buy Pro, sign in with the account you bought it on.
 
 1. Choose **OSMates > Settings**, then click **Account** in the sidebar.
 2. Click **Sign In**.
 3. Sign in on the page that opens.
 
-With Pro early access, the pane's Pro updates row reads "A year from OSMates 1.0" until 1.0 comes out. Then Pro updates through shows the day your [year of updates](editions.md#pros-year-of-updates) ends.
+With Pro early access, Pro updates reads "A year from OSMates 1.0" until 1.0 comes out, when your [year of updates](editions.md#pros-year-of-updates) starts.
 
 To sign in from Terminal:
 

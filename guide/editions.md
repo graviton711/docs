@@ -10,7 +10,7 @@ Free, Pro, and Team differ in who may use them and what they unlock, and only Pr
 | Pro | Work use, by one person on up to 3 Macs | Any number |
 | Team | Work use in an organization, with Pro for each named seat on up to 3 Macs | Any number |
 
-Prices are at https://osmates.com/pricing. Until OSMates 1.0, Pro is sold as early access, and Team comes with 1.0. Free runs every system, with snapshots, clones, shared folders, networks, [remote connections](remote.md), and agents over the command line and MCP.
+Prices are at https://osmates.com/pricing. Until OSMates 1.0, Pro is sold as early access. Team comes with 1.0. Free runs every system, with snapshots, clones, shared folders, networks, [remote connections](remote.md), and agents over the command line and MCP.
 
 ## What Pro adds
 

@@ -29,7 +29,7 @@ Report problems in the `#osmates-feedback` forum on Discord, as [Report a proble
 
 ## Editions during the beta
 
-Pro is on sale as early access at [osmates.com/pricing](https://osmates.com/pricing). Buying needs no invite: the download is on your TablePro Account, as [Download OSMates](install.md#download-osmates) explains. Early access runs as Pro on every beta, and its [year of updates](editions.md#pros-year-of-updates) starts when 1.0 comes out.
+Pro is on sale as early access at [osmates.com/pricing](https://osmates.com/pricing). Buying needs no invite: the download is on your TablePro Account, as [Download OSMates](install.md#download-osmates) explains. Early access runs as Pro on every beta until 1.0, and its [year of updates](editions.md#pros-year-of-updates) starts when 1.0 comes out.
 
 Testers run Free unless they buy early access. Team comes with OSMates 1.0.
 
