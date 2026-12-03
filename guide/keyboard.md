@@ -82,6 +82,8 @@ In this table, ⌘ is Command, ⌥ is Option, ⌃ is Control, ⇧ is Shift, and 
 | ⌃⌘I | Library | Show or hide the inspector |
 | ⌘0 | Library | Show the library window |
 | ⌘, | Library | OSMates Settings |
+| ⌘[ | Settings | Back |
+| ⌘] | Settings | Forward |
 | ⌥⌘, | Library and machine window | Machine Settings |
 | ⌘R | Library and machine window | Start or Resume |
 | ⌥⌘R | Library and machine window | Start with Basic Display |
