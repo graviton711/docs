@@ -77,13 +77,14 @@ In this table, ⌘ is Command, ⌥ is Option, ⌃ is Control, ⇧ is Shift, and 
 | ⌘N | Library | New Machine |
 | ⌘O | Library | Open an ISO, IPSW, disk image, or another app's machine |
 | ⌘F | Library | Search Machines |
+| ⌘F | Settings and Machine Settings | Search settings |
 | ⌘1 | Library | Overview |
 | ⌘2 | Library | Snapshots |
 | ⌃⌘I | Library | Show or hide the inspector |
 | ⌘0 | Library | Show the library window |
 | ⌘, | Library | OSMates Settings |
-| ⌘[ | Settings | Back |
-| ⌘] | Settings | Forward |
+| ⌘[ | Settings and Machine Settings | Back |
+| ⌘] | Settings and Machine Settings | Forward |
 | ⌥⌘, | Library and machine window | Machine Settings |
 | ⌘R | Library and machine window | Start or Resume |
 | ⌥⌘R | Library and machine window | Start with Basic Display |

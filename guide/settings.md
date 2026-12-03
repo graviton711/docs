@@ -4,7 +4,7 @@ Each machine has its own hardware, display, sound, and device settings, apart fr
 
 ## Find a setting
 
-Select the machine, choose **Machine > Machine Settings**, then click a pane.
+Select the machine, choose **Machine > Machine Settings**, then click a pane in the sidebar. The window opens on the pane you used last for that machine.
 
 | To change | Pane | Guide |
 |---|---|---|
@@ -21,7 +21,11 @@ Select the machine, choose **Machine > Machine Settings**, then click a pane.
 | Snapshot schedule | Snapshots | [Save and restore a machine](snapshots.md#schedule-automatic-snapshots) |
 | Agent recording, access, and credentials | Agents | [Review what an agent did](agent-history.md), [Keep tokens out of your machines](credentials.md) |
 
-Only machines that have sound show the Sound pane, and only those with a camera or security key show Devices. [What each system supports](engines.md) lists which ones do. App settings are in [Find your way around](app.md#change-osmates-settings).
+The sidebar lists only the panes the machine has. Display needs a display, Sound needs sound, and Devices needs a camera or a security key. [What each system supports](engines.md) lists which machines have them.
+
+To find a setting, type in **Search** at the top of the sidebar, or press Command-F. Results come from this machine's settings and replace the panes as you type, each under its pane's name. Select one to open its pane with the setting in view. Press Escape to see the panes again.
+
+To return to the pane you saw before, click **Back** in the toolbar or press Command-Left Bracket. To go forward again, click **Forward** or press Command-Right Bracket. App settings are in [Find your way around](app.md#change-osmates-settings).
 
 ## Change CPUs and memory
 
