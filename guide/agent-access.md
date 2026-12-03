@@ -4,14 +4,17 @@ Answer an AI agent's questions, give it access ahead of time, and change or revo
 
 ## Allow an agent
 
-When an agent first asks to use a machine, a question window opens.
+When an agent first asks to use a machine, a question window opens in OSMates. If you're in another app, the OSMates icon bounces once in the Dock.
 
-1. Read the program's name and what it wants to do.
-2. Click **Allow** or **Don't Allow**.
+1. Switch to OSMates. The question window is in front of its other windows.
+2. Read the program's name and what it wants to do.
+3. Click **Allow** or **Don't Allow**.
 
 ![The question window for Codex, which asks to use the windows-11 machine and lists what it may do](../images/agent-access-question.png)
 
-Escape refuses, and Return does neither. From another app, click the notification that appears. To answer later, select **Permissions** in the library, select the question under **Waiting for You**, then click **Answer**.
+Escape refuses, and Return does neither. With notifications for OSMates turned on, clicking the notification also shows the question. To answer later, select **Permissions** in the library, select the question under **Waiting for You**, then click **Answer**.
+
+Some agents' apps show a link to the question. Open it on the Mac where the agent runs to bring the question forward.
 
 These actions need your answer every time:
 
