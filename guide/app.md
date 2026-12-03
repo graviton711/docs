@@ -50,6 +50,8 @@ Choose **OSMates > Settings**, then click a pane in the sidebar. Settings opens 
 
 To find a setting, type in **Search** at the top of the sidebar, or press Command-F. Results replace the panes as you type, each under its pane's name. Select one to open its pane with the setting in view. Press Escape to see the panes again.
 
+To return to the pane you saw before, click **Back** in the toolbar or press Command-Left Bracket. To go forward again, click **Forward** or press Command-Right Bracket.
+
 A machine's own settings are in [Change a machine's settings](settings.md).
 
 ## Manage notifications
