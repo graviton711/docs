@@ -28,24 +28,27 @@ To see the system, CPUs, memory, keyboards, and account the machine has, choose 
 
 ## Use the menu bar
 
-1. Choose **OSMates > Settings**, then click **General**.
+1. Choose **OSMates > Settings**, then click **General** in the sidebar.
 2. Turn on **Show OSMates in the menu bar**.
 
 The menu bar item lists running machines with their actions, and Start for stopped ones. Questions from agents wait at its top. With the item on, closing the library keeps OSMates open in the Dock.
 
 ## Change OSMates settings
 
-Choose **OSMates > Settings**, then click a pane:
+Choose **OSMates > Settings**, then click a pane in the sidebar. Settings opens on the pane you used last.
 
 | Pane | Settings |
 |---|---|
-| General | Menu bar, quitting machines, [Time Machine](volumes.md#back-up-machines-with-time-machine), [downloaded images](volumes.md#keep-downloaded-images-on-another-drive), and the [background service](install.md#start-the-background-service) |
+| General | The menu bar, quitting machines, and the [background service](install.md#start-the-background-service) |
 | Account | Your [edition](editions.md) and [account](account.md) |
 | Agents | [Agent apps](agents.md) |
 | Command Line | The [`osmates` command](install.md#add-the-command-line) and [ssh by name](ssh.md#reach-machines-by-name) |
 | Remote | [Paired Macs](remote.md), connections, and tokens |
+| Storage | [Time Machine](volumes.md#back-up-machines-with-time-machine) and [downloaded images](volumes.md#keep-downloaded-images-on-another-drive) |
 | Updates | [Automatic updates](update.md) |
 | Privacy | [Crash reports and usage statistics](diagnostics.md) |
+
+To find a setting, type in **Search** at the top of the sidebar, or press Command-F. Results replace the panes as you type, each under its pane's name. Select one to open its pane with the setting in view. Press Escape to see the panes again.
 
 A machine's own settings are in [Change a machine's settings](settings.md).
 

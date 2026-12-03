@@ -6,7 +6,7 @@ Pair two Macs, then open and control one Mac's machines from the other.
 
 The Mac with the machines is the host. The other Mac reaches it on the same network, or through a VPN you run.
 
-1. On the host, choose **OSMates > Settings**, then click **Remote**.
+1. On the host, choose **OSMates > Settings**, then click **Remote** in the sidebar.
 2. Under **This Network**, turn on **Let your other Macs connect**.
 3. Under **Paired Macs**, click **Pair a Mac**. The host waits five minutes.
 4. On the other Mac, click **Connect to a Mac** in **Remote** settings.

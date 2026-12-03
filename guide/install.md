@@ -1,12 +1,14 @@
 # Install OSMates
 
-Install the app, start its background service, and add the `osmates` command to Terminal.
+Download OSMates, start its background service, and add the `osmates` command to Terminal.
 
 Requires macOS 27 or later on a Mac with Apple silicon.
 
 ## Download OSMates
 
-During the beta, download `OSMates-<version>.dmg` through your [beta invite](beta.md#accept-the-invite).
+During the beta, download OSMates from [osmates.com/beta](https://osmates.com/beta) once you've [accepted your invite](beta.md#accept-the-invite). If you see **Sign in with Discord**, click it, then click **Download**.
+
+The disk image is named `OSMates-<version>.dmg`. Later versions come in the app, as [Update OSMates](update.md) explains.
 
 ## Open OSMates the first time
 
@@ -23,11 +25,11 @@ The background service keeps machines running after you quit OSMates. If the wel
 1. Click **Open Login Items Settings**.
 2. Turn on **OSMates**, then return to OSMates.
 
-To check the service later, choose **OSMates > Settings**, then click **General**.
+To check the service later, choose **OSMates > Settings**, then click **General** in the sidebar.
 
 ## Add the command line
 
-1. Choose **OSMates > Settings**, then click **Command Line**.
+1. Choose **OSMates > Settings**, then click **Command Line** in the sidebar.
 2. Turn on **osmates in Terminal** and **Add ~/.local/bin to the PATH**.
 3. Open a new Terminal window and run `osmates status`. It shows whether the background service is running.
 
@@ -47,18 +49,14 @@ To install the command for every account on this Mac instead:
 sudo mkdir -p /usr/local/bin && sudo ln -sfn /Applications/OSMates.app/Contents/Helpers/osmates /usr/local/bin/osmates
 ```
 
-## Connect your beta account
-
-During the beta, updates come only to a Mac connected with your Discord account. See [Join the beta](beta.md#connect-your-beta-account).
-
 ## Uninstall OSMates
 
 1. Shut down every machine.
 2. For each AI agent you connected, run `osmates mcp uninstall <client>`, with a name from `osmates mcp clients`.
 3. If you set up ssh by name, run `osmates ssh-config uninstall`.
-4. Choose **OSMates > Settings**, click **Command Line**, then turn off both switches.
+4. Choose **OSMates > Settings**, click **Command Line** in the sidebar, then turn off both switches.
 5. If you signed in, [sign out](account.md#sign-out) and remove this Mac to free its place.
-6. Click **General**, then click **Unregister**.
+6. Click **General** in the sidebar, then click **Unregister**.
 7. Quit OSMates and move it to the Trash.
 
 Your machines stay in `~/Library/Application Support/OSMates`, and downloaded images in `~/Library/Caches/OSMates` or the folder you chose. To delete both folders, which you can't undo:

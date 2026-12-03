@@ -27,11 +27,12 @@ An engine runs each machine: the OSMates engine or Apple Virtualization. [What e
 
 ## Get help
 
-To open this guide from the app, choose **Help > OSMates Help**. Help > Known Issues opens the first page below.
+To open this guide from the app, choose **Help > OSMates Help**. Help > Known Issues and Help > Report a Problem open the first two pages below.
 
 - [Fix a known problem](known-issues.md)
+- [Report a problem](report-a-problem.md)
+- [Collect diagnostics](diagnostics.md)
 - [What isn't supported yet](not-yet.md)
-- [Report a problem](diagnostics.md)
 - [Questions](faq.md)
 
 ## Reference

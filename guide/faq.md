@@ -56,4 +56,4 @@ Yes. [Another Mac](remote.md) opens them in its own windows, and a [phone or bro
 
 ## What does OSMates collect?
 
-Update checks send your IP address and app version to osmates.com. A [signed-in Mac](account.md#what-a-signed-in-mac-sends) checks its account once a day. Crash reports and usage statistics stay off until you [turn them on](diagnostics.md#send-crash-reports-and-usage-statistics).
+Update checks send your IP address and app version to downloads.osmates.com. A [signed-in Mac](account.md#what-a-signed-in-mac-sends) checks its account once a day. Crash reports and usage statistics stay off until you [turn them on](diagnostics.md#send-crash-reports-and-usage-statistics).
