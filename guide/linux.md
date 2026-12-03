@@ -24,7 +24,7 @@ Add `--user` for another account name. Connect with `osmates ssh dev`, or [find 
 
 ## Give the account a password
 
-A password signs you in at the console and over SSH, and answers admin prompts. Your SSH keys work beside it, and sudo asks for no password. OSMates sends the guest a hash of the password and keeps neither. Without a password, the account signs in over SSH with keys only.
+A password signs you in at the console and answers admin prompts. SSH takes your keys only, with or without a password, and sudo asks for no password. OSMates sends the guest a hash of the password and keeps neither.
 
 To create a server with a password in Terminal, pipe it in:
 
