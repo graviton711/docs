@@ -35,7 +35,7 @@ Prices are at https://osmates.com/pricing. Free runs every system, with snapshot
 
 ## See your edition
 
-Choose **OSMates > Settings**, then click **Account**. The pane shows your edition, why this Mac runs it, and what Pro and Team add.
+Choose **OSMates > Settings**, then click **Account** in the sidebar. The pane shows your edition, why this Mac runs it, and what Pro and Team add.
 
 To see the same in Terminal:
 
@@ -62,8 +62,8 @@ Pro comes with a year of updates. A release runs as Pro or Free by the date it c
 | After your last year ends | Free |
 | Between a year's end and a renewal paid after it | Free, and renewing again doesn't change that |
 
-OSMates doesn't install a release that would run as Free. To install it anyway, choose **OSMates > Settings**, click **Updates**, then click **Install Anyway**.
+OSMates doesn't install a release that would run as Free. To install it anyway, choose **OSMates > Settings**, click **Updates** in the sidebar, then click **Install Anyway**.
 
-To renew, choose **OSMates > Settings**, click **Account**, then click **Manage Account**. Renew before your year ends, and the next year starts where it ends. Renew later, and it starts on the day you pay.
+To renew, choose **OSMates > Settings**, click **Account** in the sidebar, then click **Manage Account**. Renew before your year ends, and the next year starts where it ends. Renew later, and it starts on the day you pay.
 
 Team has no year of updates. A seat covers every release while you hold it.

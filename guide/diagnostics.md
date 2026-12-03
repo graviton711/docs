@@ -48,7 +48,7 @@ On a standard Mac account, panic and memory reports are left out. macOS lets onl
 
 Both are off until you turn them on.
 
-1. Choose **OSMates > Settings**, then click **Privacy**.
+1. Choose **OSMates > Settings**, then click **Privacy** in the sidebar.
 2. Turn on **Send crash reports**, **Send usage statistics**, or both.
 3. To read what's waiting or already sent, click **Show Reports**.
 

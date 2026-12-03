@@ -4,13 +4,13 @@ Register OSMates with an AI agent so it can run programs and use a machine's des
 
 ## Register OSMates with your agent
 
-1. Choose **OSMates > Settings**, then click **Agents**.
+1. Choose **OSMates > Settings**, then click **Agents** in the sidebar.
 2. Under **On This Mac**, click **Connect** next to your client.
 3. Choose the agent's tools next to **Tools**. See [Pick a profile](#pick-a-profile).
 4. Check the **Adds** and **Removes** lines for each settings file, then click **Connect**.
 5. Restart the client, or start a new session, as the sheet says.
 
-![The Agents settings pane, with Claude Code and Codex connected and Cursor not connected](../images/agents-settings.png)
+![Settings with Agents selected in the sidebar, showing Claude Code and Codex connected and Cursor not connected](../images/agents-settings.png)
 
 OSMates looks for clients on this Mac. It knows these clients: Claude Code, Claude Desktop, Codex, Gemini CLI, Antigravity, Grok Build, Cursor, VS Code, Devin, Cline, Zed, OpenCode, Xcode and Hermes Agent.
 

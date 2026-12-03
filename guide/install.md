@@ -25,11 +25,11 @@ The background service keeps machines running after you quit OSMates. If the wel
 1. Click **Open Login Items Settings**.
 2. Turn on **OSMates**, then return to OSMates.
 
-To check the service later, choose **OSMates > Settings**, then click **General**.
+To check the service later, choose **OSMates > Settings**, then click **General** in the sidebar.
 
 ## Add the command line
 
-1. Choose **OSMates > Settings**, then click **Command Line**.
+1. Choose **OSMates > Settings**, then click **Command Line** in the sidebar.
 2. Turn on **osmates in Terminal** and **Add ~/.local/bin to the PATH**.
 3. Open a new Terminal window and run `osmates status`. It shows whether the background service is running.
 
@@ -54,9 +54,9 @@ sudo mkdir -p /usr/local/bin && sudo ln -sfn /Applications/OSMates.app/Contents/
 1. Shut down every machine.
 2. For each AI agent you connected, run `osmates mcp uninstall <client>`, with a name from `osmates mcp clients`.
 3. If you set up ssh by name, run `osmates ssh-config uninstall`.
-4. Choose **OSMates > Settings**, click **Command Line**, then turn off both switches.
+4. Choose **OSMates > Settings**, click **Command Line** in the sidebar, then turn off both switches.
 5. If you signed in, [sign out](account.md#sign-out) and remove this Mac to free its place.
-6. Click **General**, then click **Unregister**.
+6. Click **General** in the sidebar, then click **Unregister**.
 7. Quit OSMates and move it to the Trash.
 
 Your machines stay in `~/Library/Application Support/OSMates`, and downloaded images in `~/Library/Caches/OSMates` or the folder you chose. To delete both folders, which you can't undo:

@@ -4,7 +4,7 @@ Connect a script, test harness, or agent to OSMates over HTTP instead of startin
 
 ## Turn on MCP over HTTP
 
-1. Choose **OSMates > Settings**, then click **Remote**.
+1. Choose **OSMates > Settings**, then click **Remote** in the sidebar.
 2. Under **This Mac**, turn on **Serve MCP over HTTP on this Mac**.
 
 In Terminal, run `osmates remote set local on`.

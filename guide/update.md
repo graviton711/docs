@@ -12,7 +12,7 @@ A Mac with Pro gets only the releases its year of updates covers. See [After Pro
 
 ## Change automatic updates
 
-Choose **OSMates > Settings**, then click **Updates**.
+Choose **OSMates > Settings**, then click **Updates** in the sidebar.
 
 | Switch | Default | When on |
 |---|---|---|
@@ -25,7 +25,7 @@ To check now, click **Check Now**. Last checked shows when the last check ran.
 
 Betas come before a release, to try what it changes. Include beta versions is on in a beta of OSMates and off in a release, until you change it.
 
-1. Choose **OSMates > Settings**, then click **Updates**.
+1. Choose **OSMates > Settings**, then click **Updates** in the sidebar.
 2. Turn **Include beta versions** on or off.
 
 With it off, a beta gets no update until a newer release comes out.
