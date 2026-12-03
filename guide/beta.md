@@ -25,7 +25,7 @@ On a Mac you connected, Beta Updates can say "Can't check your beta access right
 
 ## Talk to the team
 
-Report problems in the `#osmates-feedback` forum on Discord, as [Report a problem](report-a-problem.md) explains. Each new version is announced in `#osmates-releases`.
+Testers report problems in the `#osmates-feedback` forum on Discord, and each new version is announced in `#osmates-releases`. With Pro early access and no invite, email support@osmates.com instead. [Report a problem](report-a-problem.md) explains both.
 
 ## Editions during the beta
 
