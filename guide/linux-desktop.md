@@ -32,7 +32,7 @@ OSMates sends the guest a hash of the password and keeps neither. For a second d
 
 ## Sign in and out
 
-Each desktop signs in to your account at every start, so AI agents find it ready. Your password unlocks the screen and answers admin prompts. It signs you in at the login screen, at the text console, and over SSH, beside your SSH keys. sudo asks for no password.
+Each desktop signs in to your account at every start, so AI agents find it ready. Your password unlocks the screen and answers admin prompts. It signs you in at the login screen and the text console. SSH takes your keys only, and sudo asks for no password.
 
 On Debian 13 Desktop, **Log Out** and **Switch User** leave the login screen, where your password signs you in. Omarchy signs in again after you log out.
 
