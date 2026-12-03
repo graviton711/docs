@@ -8,15 +8,22 @@ OSMates has two engines. The OSMates engine is OSMates' own virtual machine moni
 
 - Windows and FreeBSD run on the OSMates engine.
 - macOS runs on Apple Virtualization.
-- Linux runs on Apple Virtualization. A Debian, Ubuntu, or Fedora server made from a library image can run on the OSMates engine instead.
+- Linux desktops run on the OSMates engine: Debian 13 Desktop, Omarchy, Fedora Workstation, and Linux from an ISO.
+- Linux servers run on Apple Virtualization: Debian, Ubuntu, and Fedora from the library, the server ISOs, the image for agents, disk images, and imported machines.
 
-Linux desktops, Omarchy, the image for agents, the server ISOs, disk images, and imported machines run on Apple Virtualization only. To put a server on the OSMates engine, choose it when you [create the server](linux.md#run-a-server-on-the-osmates-engine). You can't change a machine's engine later.
+A desktop, Linux from an ISO, or a server from the library can run on the other engine. Choose it under **Engine** when you [create the machine](create-machine.md#in-the-app), or with `--engine` in Terminal. You can't change a machine's engine later.
+
+## Choose an engine for Linux
+
+The OSMates engine has 3D acceleration on every macOS that OSMates runs on, a camera, a security key, and up to 4 displays. Apple Virtualization has Rosetta for x86_64 programs, and 3D acceleration and Secure Boot on macOS 27.
+
+On macOS 26, a Linux machine gets Rosetta or 3D acceleration, not both. Choose Apple Virtualization for a desktop only when you need Rosetta, or Secure Boot on macOS 27.
 
 ## Features by system
 
-| Feature | Windows | Linux server, OSMates engine | Linux, Apple Virtualization | macOS | FreeBSD |
+| Feature | Windows | Linux, OSMates engine | Linux, Apple Virtualization | macOS | FreeBSD |
 |---|---|---|---|---|---|
-| Sound | Yes | Yes | Debian 13 Desktop, Omarchy, and Fedora Workstation | Yes | Yes |
+| Sound | Yes | Yes | Desktops | Yes | Yes |
 | Microphone switch takes effect | At once | At once | At the next start | At the next start | At once |
 | [Your Mac's camera](camera.md) | Yes | Yes | No | No | No |
 | [Security key](security-key.md) | Yes | Yes | No | No | No |
@@ -29,6 +36,7 @@ Linux desktops, Omarchy, the image for agents, the server ISOs, disk images, and
 | TPM 2.0 | Yes | No | No | No | No |
 | Rosetta for x86_64 programs | Not applicable | No | Yes, a setting | Not applicable | No |
 | 3D acceleration | No, drawn in software | Yes, with a display | Yes, with a display, macOS 27 | Metal | No |
+| Keys at the boot menu with 3D on | Not applicable | Yes | No | Not applicable | Not applicable |
 | Suspend, and memory in snapshots | Yes | Yes, with 3D off | Yes, with 3D off | Yes | Yes |
 | Displays | 1 | Up to 4 | 1 | 1 | 1 |
 | Nested virtualization, M3 or later | Yes | Yes | Yes | No | No |

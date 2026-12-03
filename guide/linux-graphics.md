@@ -24,21 +24,22 @@ At scale 2, the height must be even. Widths go in steps of 8, up to 4088 by 4095
 
 With 3D acceleration, programs draw on your Mac's GPU through Mesa's virgl driver. They get OpenGL ES 3.0 and desktop OpenGL 2.1. Linux 7.2 with Mesa 26.2.4 or later also gets Vulkan 1.4, through Mesa's Venus driver. Debian 13 has neither and stays on OpenGL.
 
-On Apple Virtualization, 3D acceleration needs macOS 27 or later on your Mac. On macOS 26, Linux desktops and Omarchy are made without it and draw on the software display, a machine made with it on a Mac with macOS 27 starts without it, and the switch can only go off. A server on the OSMates engine gets 3D on either macOS.
+| Engine | 3D acceleration |
+|---|---|
+| OSMates engine | On macOS 26.4 and later. Debian 13 Desktop and Omarchy start with it on. |
+| Apple Virtualization | On macOS 27 or later. On macOS 26, the switch stays off, and a machine made with it on starts on the software display. |
 
-On macOS 27, Debian 13 Desktop and Omarchy start with it on. For another machine with a display:
+Desktops run on the OSMates engine unless you choose Apple Virtualization when you create them, as [Create a Linux desktop](linux-desktop.md#choose-the-engine) explains. For another machine with a display:
 
 1. Shut the machine down.
 2. Choose **Machine > Machine Settings**, then click **Display**.
 3. Turn on **3D Acceleration**, then start the machine. In the guest, `eglinfo -B` names `virgl` as the renderer.
 
-In Terminal, run `osmates vm set dev --3d`. `--no-3d` returns to the software display at the next start, as the machine does if the GPU can't start. To create a machine with 3D, add a display:
+In Terminal, run `osmates vm set dev --3d`. `--no-3d` returns to the software display at the next start, as the machine does if the GPU can't start. To create a server with 3D on the OSMates engine:
 
 ```sh
-osmates vm create box --display 1600x900 --3d
+osmates vm create box --display 1600x900 --3d --engine hypervisor
 ```
-
-For a server on the OSMates engine, add `--engine hypervisor` too.
 
 ### Add Vulkan to Omarchy
 
