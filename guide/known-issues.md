@@ -90,7 +90,7 @@ Workaround: set the scale in the desktop's display settings, or resize the windo
 
 A Linux machine on Apple Virtualization, or a macOS machine, can refuse a USB camera, microphone, headset, or Bluetooth adapter. The attach fails with the reason.
 
-Workaround: attach the device to a Windows machine, or to a Linux server on the OSMates engine. See [Use USB devices](usb.md) and [What each system supports](engines.md).
+Workaround: attach the device to a Windows machine, or to a Linux machine on the OSMates engine. See [Use USB devices](usb.md) and [What each system supports](engines.md).
 
 ## Shared folder doesn't report deleted files
 
