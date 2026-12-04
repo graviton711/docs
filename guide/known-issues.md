@@ -86,12 +86,6 @@ With [3D acceleration](linux-graphics.md) on, a Linux desktop learns the display
 
 Workaround: set the scale in the desktop's display settings, or resize the window.
 
-## Fedora Workstation's creation fails with 3D acceleration on
-
-With 3D acceleration turned on in New Machine or with `--3d`, Fedora Workstation's creation doesn't finish. On Apple Virtualization the installer stops soon after it starts. On the OSMates engine the creation fails after the installation.
-
-Workaround: delete the creation, then create the machine with 3D acceleration off. On the OSMates engine, [turn 3D acceleration on](linux-graphics.md#use-3d-acceleration) once the creation finishes.
-
 ## A camera or microphone doesn't attach
 
 A Linux machine on Apple Virtualization, or a macOS machine, can refuse a USB camera, microphone, headset, or Bluetooth adapter. The attach fails with the reason.
