@@ -63,6 +63,20 @@ A running machine gets the new displays at once, as monitors plugged in. In Term
 
 Type and point in any display's window, and drag windows from one display to another. Arrange the displays in the guest's display settings. Until the guest agent runs, the pointer works on Display 1 only. It stays there on a desktop other than X11, GNOME, KDE Plasma, and Hyprland.
 
+## Size each display
+
+Each display takes the size of its window. Resize a display's window, zoom it, or put it in full screen, and that display follows. The displays beside it move along, so a row of displays keeps touching.
+
+With Retina on, each display after the first draws at its screen's scale: 2 on a Retina screen, 1 on another. GNOME, KDE Plasma, and Hyprland scale each display on its own. Xfce keeps one scale for every display.
+
+To give one display a size in Terminal, name it counted from 0, so Display 2 is 1:
+
+```sh
+osmates vm resize dev 1920x1080 --scale 1 --display 1
+```
+
+Only Display 1's size stays with the machine. The others take their windows' sizes again at the next start.
+
 ## Limits
 
 | With 3D acceleration on | Apple Virtualization | OSMates engine |
