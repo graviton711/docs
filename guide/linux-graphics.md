@@ -26,10 +26,10 @@ With 3D acceleration, programs draw on your Mac's GPU through Mesa's virgl drive
 
 | Engine | 3D acceleration |
 |---|---|
-| OSMates engine | On macOS 26.4 and later. Debian 13 Desktop and Omarchy start with it on. |
+| OSMates engine | On macOS 26.4 and later. |
 | Apple Virtualization | On macOS 27 or later. On macOS 26, the switch stays off, and a machine made with it on starts on the software display. |
 
-Desktops run on the OSMates engine unless you choose Apple Virtualization when you create them, as [Create a Linux desktop](linux-desktop.md#choose-the-engine) explains. For another machine with a display:
+Debian 13 Desktop and Omarchy start with it on: on Apple Virtualization on macOS 27, and on the OSMates engine on macOS 26, as [Create a Linux desktop](linux-desktop.md#choose-the-engine) explains. For another machine with a display:
 
 1. Shut the machine down.
 2. Choose **Machine > Machine Settings**, then click **Display**.
