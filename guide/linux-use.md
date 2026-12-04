@@ -25,7 +25,7 @@ For Retina and 3D acceleration, see [Displays and 3D in Linux](linux-graphics.md
 
 ## Run x86_64 programs with Rosetta
 
-Rosetta runs x86_64 programs in a Linux machine on Apple Virtualization. It's off on new machines, and the OSMates engine has none. Servers run on Apple Virtualization, and so do desktops on macOS 27. On macOS 26, desktops run on the OSMates engine unless you choose Apple Virtualization when you [create them](linux-desktop.md#choose-the-engine), where they have no 3D acceleration.
+Rosetta runs x86_64 programs in a Linux machine on Apple Virtualization. It's off on new machines, and the OSMates engine has none. Servers run on Apple Virtualization, and so do desktops on macOS 27. On macOS 26, a desktop needs Apple Virtualization chosen when you [create it](linux-desktop.md#choose-the-engine), and then has no 3D acceleration.
 
 1. Shut the machine down.
 2. Choose **Machine > Machine Settings**, then click **Hardware**.

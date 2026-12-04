@@ -16,11 +16,14 @@ OSMates checks each download against the vendor's checksum, and later machines r
 
 ## Choose the engine
 
-On macOS 27, a desktop runs on Apple Virtualization, with 3D acceleration and Rosetta. On macOS 26, it runs on the OSMates engine, the one with 3D acceleration there. [What each system supports](engines.md) compares the engines.
+On macOS 27, a desktop runs on Apple Virtualization, which starts it in less than half the time the OSMates engine takes. On macOS 26, it runs on the OSMates engine, the only one with 3D acceleration there.
 
-Choose the other engine under **Engine** when you create the desktop. The OSMates engine adds a camera, a security key, up to 4 displays, and keys at the boot menu. On macOS 26, a desktop on Apple Virtualization draws in software.
+To use the other engine, choose it under **Engine** when you create the desktop:
 
-A desktop keeps its engine. One made on Apple Virtualization on macOS 27 starts on the software display on macOS 26. For 3D there, create a new desktop and copy your files over a [shared folder](files.md).
+- The OSMates engine adds a camera, a security key, up to 4 displays, and keys at the boot menu. It has no Rosetta or Secure Boot.
+- Apple Virtualization adds Rosetta for x86_64 programs. On macOS 26, it draws the desktop in software.
+
+A desktop keeps its engine. One made on Apple Virtualization on macOS 27 starts on the software display on macOS 26. For 3D there, create a new desktop and copy your files over a [shared folder](files.md). [What each system supports](engines.md) compares the engines.
 
 ## Create the desktop
 
