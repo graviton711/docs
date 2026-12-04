@@ -228,7 +228,7 @@
                 "valueName": "scale"
               },
               {
-                "abstract": "Linux with a display: draw with the Mac's GPU, OpenGL ES 3.0. Default: on for debian-13-desktop and omarchy.",
+                "abstract": "Linux with a display: draw with the Mac's GPU, OpenGL ES 3.0. Default: on for debian-13-desktop, omarchy and fedora-44-workstation-iso.",
                 "discussion": "A machine with 3D can't be suspended or keep its memory in a snapshot.",
                 "isOptional": true,
                 "isRepeating": false,
@@ -248,7 +248,7 @@
                 "valueName": "3d"
               },
               {
-                "abstract": "Linux with a display: draw with the Mac's GPU, OpenGL ES 3.0. Default: on for debian-13-desktop and omarchy.",
+                "abstract": "Linux with a display: draw with the Mac's GPU, OpenGL ES 3.0. Default: on for debian-13-desktop, omarchy and fedora-44-workstation-iso.",
                 "discussion": "A machine with 3D can't be suspended or keep its memory in a snapshot.",
                 "isOptional": true,
                 "isRepeating": false,
@@ -308,7 +308,7 @@
                 "valueName": "no-secure-boot"
               },
               {
-                "abstract": "A Linux machine's engine: hypervisor for the OSMates engine, or virtualization for Apple Virtualization. Default: virtualization, but hypervisor for an ISO you install, and for a desktop on a Mac before macOS 27.",
+                "abstract": "A Linux machine's engine: hypervisor for the OSMates engine, or virtualization for Apple Virtualization. Default: hypervisor for a desktop or an ISO you install, virtualization otherwise.",
                 "allValues": [
                   "virtualization",
                   "hypervisor"
@@ -391,7 +391,7 @@
               },
               {
                 "abstract": "Windows: Microsoft's Windows 11 ISO for Arm. linux-iso: the arm64 ISO to install from.",
-                "discussion": "OSMates checks a Windows ISO before it copies anything, and says why when it can't install from it. linux-iso puts the ISO in the DVD drive without copying it, and you install in the machine's window.",
+                "discussion": "OSMates checks a Windows ISO before it copies anything, and says why when it can't install from it. linux-iso puts the ISO in the DVD drive, and you install in the machine's window. It copies the ISO only for Apple Virtualization, when the ISO is on another volume than the machine: the copy takes the ISO's size until you eject it.",
                 "isOptional": true,
                 "isRepeating": false,
                 "kind": "option",
@@ -2265,7 +2265,7 @@
               },
               {
                 "abstract": "Draw a Linux machine's display with the Mac's GPU, OpenGL ES 3.0, from its next start.",
-                "discussion": "--no-3d goes back to the engine's 2D display. A machine with 3D can't be suspended or keep its memory in a snapshot. debian-13-desktop and omarchy machines have it from their creation.",
+                "discussion": "--no-3d goes back to the engine's 2D display. A machine with 3D can't be suspended or keep its memory in a snapshot. debian-13-desktop, omarchy and fedora-44-workstation-iso machines have it from their creation.",
                 "isOptional": true,
                 "isRepeating": false,
                 "kind": "flag",
@@ -2285,7 +2285,7 @@
               },
               {
                 "abstract": "Draw a Linux machine's display with the Mac's GPU, OpenGL ES 3.0, from its next start.",
-                "discussion": "--no-3d goes back to the engine's 2D display. A machine with 3D can't be suspended or keep its memory in a snapshot. debian-13-desktop and omarchy machines have it from their creation.",
+                "discussion": "--no-3d goes back to the engine's 2D display. A machine with 3D can't be suspended or keep its memory in a snapshot. debian-13-desktop, omarchy and fedora-44-workstation-iso machines have it from their creation.",
                 "isOptional": true,
                 "isRepeating": false,
                 "kind": "flag",
@@ -3608,6 +3608,26 @@
                 "valueName": "scale"
               },
               {
+                "abstract": "The display, from 0 to 3: a Linux machine on the OSMates engine can have up to 4.",
+                "defaultValue": "0",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
+              },
+              {
                 "abstract": "Print machine-readable JSON.",
                 "isOptional": true,
                 "isRepeating": false,
@@ -3628,7 +3648,7 @@
               }
             ],
             "commandName": "resize",
-            "discussion": "A running Windows machine shows the new size within a second at a user's desktop or its lock screen; at the login screen or a User Account Control prompt it waits for that desktop. Windows takes a new scale on the user's desktop and draws at it from the next sign-in, so a scale set at the login screen or on a stopped machine shows from the second. A Linux X11 desktop changes its mode, and the result says when it keeps its own; at scale 2 Hyprland draws at twice the size, GNOME does with 3D acceleration on, and Xfce keeps its own scale; a Linux console keeps its own mode inside the new size, with bars around it; a macOS machine keeps the scale and density its window gave it. A stopped machine starts with the new display.",
+            "discussion": "A running Windows machine shows the new size within a second at a user's desktop or its lock screen; at the login screen or a User Account Control prompt it waits for that desktop. Windows takes a new scale on the user's desktop and draws at it from the next sign-in, so a scale set at the login screen or on a stopped machine shows from the second. A Linux X11 desktop changes its mode, and the result says when it keeps its own; GNOME, Plasma and Hyprland take the mode and the scale of the display, and Xfce keeps one scale for every display; the displays beside it move with its new size. A Linux console keeps its own mode inside the new size, with bars around it; a macOS machine keeps the scale and density its window gave it. A stopped machine starts with the new display 0; a display after the first takes the size of its window again at the next start.",
             "shouldDisplay": true,
             "superCommands": [
               "osmates",
@@ -3792,7 +3812,7 @@
                 "valueName": "machine"
               },
               {
-                "abstract": "The display, from 0: a Windows machine on the OSMates engine can have up to 4.",
+                "abstract": "The display, from 0 to 3: a Linux machine on the OSMates engine can have up to 4.",
                 "defaultValue": "0",
                 "isOptional": true,
                 "isRepeating": false,
@@ -3855,7 +3875,7 @@
                 "valueName": "machine"
               },
               {
-                "abstract": "The display, from 0: a Windows machine on the OSMates engine can have up to 4.",
+                "abstract": "The display, from 0 to 3: a Linux machine on the OSMates engine can have up to 4.",
                 "defaultValue": "0",
                 "isOptional": true,
                 "isRepeating": false,
@@ -4230,7 +4250,7 @@
                 "valueName": "machine"
               },
               {
-                "abstract": "The display, from 0: a Windows machine on the OSMates engine can have up to 4.",
+                "abstract": "The display, from 0 to 3: a Linux machine on the OSMates engine can have up to 4.",
                 "defaultValue": "0",
                 "isOptional": true,
                 "isRepeating": false,
@@ -4495,6 +4515,26 @@
                 "valueName": "y"
               },
               {
+                "abstract": "The display, from 0 to 3: a Linux machine on the OSMates engine can have up to 4.",
+                "defaultValue": "0",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
+              },
+              {
                 "abstract": "The frame the coordinates come from, as vm screenshot prints it. The input is refused when the display has shown another size, or the machine started again, since.",
                 "isOptional": true,
                 "isRepeating": false,
@@ -4550,6 +4590,26 @@
                 "parsingStrategy": "default",
                 "shouldDisplay": true,
                 "valueName": "y"
+              },
+              {
+                "abstract": "The display, from 0 to 3: a Linux machine on the OSMates engine can have up to 4.",
+                "defaultValue": "0",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
               },
               {
                 "abstract": "Keys to hold, joined by +, such as shift or ctrl+alt.",
@@ -4729,6 +4789,45 @@
                 },
                 "shouldDisplay": true,
                 "valueName": "button"
+              },
+              {
+                "abstract": "The display, from 0 to 3: a Linux machine on the OSMates engine can have up to 4.",
+                "defaultValue": "0",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
+              },
+              {
+                "abstract": "The display the points after the first are on, from 0 to 3. Default: --display.",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "to-display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "to-display"
+                },
+                "shouldDisplay": true,
+                "valueName": "to-display"
               }
             ],
             "commandName": "drag",
@@ -4767,6 +4866,26 @@
                 "parsingStrategy": "default",
                 "shouldDisplay": true,
                 "valueName": "y"
+              },
+              {
+                "abstract": "The display, from 0 to 3: a Linux machine on the OSMates engine can have up to 4.",
+                "defaultValue": "0",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
               },
               {
                 "abstract": "Keys to hold, joined by +, such as shift or ctrl+alt.",
@@ -7906,7 +8025,7 @@
                 "valueName": "region"
               },
               {
-                "abstract": "The display, counted from 0. Default: 0. A Windows machine on the OSMates engine can have up to 4.",
+                "abstract": "The display, counted from 0. Default: 0. A Linux machine on the OSMates engine can have up to 4.",
                 "isOptional": true,
                 "isRepeating": false,
                 "kind": "option",
@@ -8135,7 +8254,7 @@
                 "valueName": "screenshot"
               },
               {
-                "abstract": "The display, counted from 0. Default: 0. A Windows machine on the OSMates engine can have up to 4.",
+                "abstract": "The display, counted from 0. Default: 0. A Linux machine on the OSMates engine can have up to 4.",
                 "isOptional": true,
                 "isRepeating": false,
                 "kind": "option",
@@ -8307,7 +8426,7 @@
                 "valueName": "min-confidence"
               },
               {
-                "abstract": "The display, counted from 0. Default: 0. A Windows machine on the OSMates engine can have up to 4.",
+                "abstract": "The display, counted from 0. Default: 0. A Linux machine on the OSMates engine can have up to 4.",
                 "isOptional": true,
                 "isRepeating": false,
                 "kind": "option",
@@ -8917,6 +9036,25 @@
                 "valueName": "format"
               },
               {
+                "abstract": "The display the points, --frame-id and --screenshot-after are of, counted from 0. Default: 0. Displays after 0 take the pointer once the guest agent reports the desktop's layout.",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
+              },
+              {
                 "abstract": "Print the tool's structured content as one line of JSON.",
                 "isOptional": true,
                 "isRepeating": false,
@@ -9107,6 +9245,25 @@
                 "valueName": "format"
               },
               {
+                "abstract": "The display the points, --frame-id and --screenshot-after are of, counted from 0. Default: 0. Displays after 0 take the pointer once the guest agent reports the desktop's layout.",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
+              },
+              {
                 "abstract": "Print the tool's structured content as one line of JSON.",
                 "isOptional": true,
                 "isRepeating": false,
@@ -9153,6 +9310,25 @@
                 "parsingStrategy": "default",
                 "shouldDisplay": true,
                 "valueName": "points"
+              },
+              {
+                "abstract": "The display the points after the first are on, counted from 0. Default: --display.",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "to-display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "to-display"
+                },
+                "shouldDisplay": true,
+                "valueName": "to-display"
               },
               {
                 "abstract": "Keys to hold, joined by +, such as shift or ctrl+alt.",
@@ -9286,6 +9462,25 @@
                 },
                 "shouldDisplay": true,
                 "valueName": "format"
+              },
+              {
+                "abstract": "The display the points, --frame-id and --screenshot-after are of, counted from 0. Default: 0. Displays after 0 take the pointer once the guest agent reports the desktop's layout.",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
               },
               {
                 "abstract": "Print the tool's structured content as one line of JSON.",
@@ -9518,6 +9713,25 @@
                 "valueName": "format"
               },
               {
+                "abstract": "The display the points, --frame-id and --screenshot-after are of, counted from 0. Default: 0. Displays after 0 take the pointer once the guest agent reports the desktop's layout.",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
+              },
+              {
                 "abstract": "Print the tool's structured content as one line of JSON.",
                 "isOptional": true,
                 "isRepeating": false,
@@ -9700,6 +9914,25 @@
                 "valueName": "format"
               },
               {
+                "abstract": "The display the points, --frame-id and --screenshot-after are of, counted from 0. Default: 0. Displays after 0 take the pointer once the guest agent reports the desktop's layout.",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
+              },
+              {
                 "abstract": "Print the tool's structured content as one line of JSON.",
                 "isOptional": true,
                 "isRepeating": false,
@@ -9860,6 +10093,25 @@
                 },
                 "shouldDisplay": true,
                 "valueName": "format"
+              },
+              {
+                "abstract": "The display the points, --frame-id and --screenshot-after are of, counted from 0. Default: 0. Displays after 0 take the pointer once the guest agent reports the desktop's layout.",
+                "isOptional": true,
+                "isRepeating": false,
+                "kind": "option",
+                "names": [
+                  {
+                    "kind": "long",
+                    "name": "display"
+                  }
+                ],
+                "parsingStrategy": "default",
+                "preferredName": {
+                  "kind": "long",
+                  "name": "display"
+                },
+                "shouldDisplay": true,
+                "valueName": "display"
               },
               {
                 "abstract": "Print the tool's structured content as one line of JSON.",
