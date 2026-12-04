@@ -82,9 +82,9 @@ Workaround: in the image's boot loader, add `console=hvc0 console=tty0` to the k
 
 ## GNOME or KDE picks the wrong scale
 
-With [3D acceleration](linux-graphics.md) on, a Linux desktop learns the display's size and can pick its own scale from it. GNOME keeps 100% in a window of about 800 by 450 or 800 by 500 points. KDE Plasma picks about 130%, or 225% with Retina on.
+With [3D acceleration](linux-graphics.md) on, a Linux desktop learns the display's size and can pick its own scale from it. GNOME keeps 100% in a window of about 800 by 450 or 800 by 500 points. Before you resize its window on the OSMates engine, KDE Plasma may pick about 130%, or 225% with Retina on.
 
-Workaround: set the scale in the desktop's display settings, or resize the window.
+Workaround: resize the window, which sets 100%, or 200% with Retina on. Or set the scale in the desktop's display settings.
 
 ## Linux desktop shows an extra display
 

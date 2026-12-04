@@ -17,7 +17,8 @@ At scale 2, the height must be even. Widths go in steps of 8, up to 4088 by 4095
 | Desktop | With Retina on |
 |---|---|
 | Hyprland in Omarchy | Draws at twice the size. Omarchy starts with Retina on. |
-| GNOME | Draws at twice the size with 3D acceleration on, and stays small without it |
+| GNOME | Draws at twice the size on the OSMates engine. On Apple Virtualization it does with 3D acceleration on, and stays small without it. |
+| KDE Plasma | Draws at twice the size on the OSMates engine. |
 | Xfce | Keeps its own scale and looks small. Debian 13 Desktop starts with Retina off. |
 
 ## Use 3D acceleration
@@ -67,7 +68,7 @@ Type and point in any display's window, and drag windows from one display to ano
 
 Each display takes the size of its window. Resize a display's window, zoom it, or put it in full screen, and that display follows. The displays beside it move along, so a row of displays keeps touching.
 
-With Retina on, each display after the first draws at its screen's scale: 2 on a Retina screen, 1 on another. GNOME, KDE Plasma, and Hyprland scale each display on its own. Xfce keeps one scale for every display.
+With Retina on, each display after the first draws at its screen's scale: 2 on a Retina screen, 1 on another. GNOME, KDE Plasma, and Hyprland scale each display on its own. Xfce keeps one scale for every display. Display 1 keeps the machine's scale.
 
 To give one display a size in Terminal, name it counted from 0, so Display 2 is 1:
 
@@ -75,7 +76,7 @@ To give one display a size in Terminal, name it counted from 0, so Display 2 is 
 osmates vm resize dev 1920x1080 --scale 1 --display 1
 ```
 
-Only Display 1's size stays with the machine. The others take their windows' sizes again at the next start.
+Only Display 1's size stays with the machine. Each other display's window keeps the size you gave it, and at the next start the display takes that size again. A size set in Terminal or in the guest's display settings lasts until the machine stops.
 
 ## Limits
 
