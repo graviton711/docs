@@ -64,4 +64,4 @@ osmates vm exec dev -- lsblk -f
 osmates vm exec dev -- mount -o ro /dev/sda /mnt
 ```
 
-On Apple Virtualization, a disc must be on the same drive as the machine. There, a Linux machine without a display that started without a disc must shut down before you insert one. On the OSMates engine, a disc can be on any drive.
+On Apple Virtualization, a disc must be on the same drive as the machine, and a Linux machine without a display that started without a disc must shut down before you insert one. On the OSMates engine, a disc can be on any drive.

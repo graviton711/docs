@@ -85,9 +85,9 @@ To bring the file back, run `osmates vm import <file>`.
 
 ## If OSMates can't read a drive
 
-The first time OSMates reads a removable or network drive, macOS asks whether OSMates and OSMates Worker can access it. Click **Allow** for both.
+The first time OSMates reads a removable or network drive, macOS asks whether OSMates can access it, once for the app and once for the part that runs machines. Click **Allow** both times.
 
-If you clicked **Don't Allow**, a machine or disc on that drive fails with "macOS keeps OSMates from reading". To allow it:
+If you clicked **Don't Allow**, OSMates can't use the drive, and a disc on it is refused with "macOS keeps OSMates from reading". To allow it:
 
 1. Choose **Apple menu > System Settings**, then click **Privacy & Security** in the sidebar.
 2. Click **Files & Folders**.
