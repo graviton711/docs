@@ -13,6 +13,16 @@ If the page shows **Accept the rules in Discord** instead, click **Open Discord*
 
 Then [open OSMates the first time](install.md#open-osmates-the-first-time). To download OSMates again later, sign in with Discord at osmates.com/beta.
 
+## Join with Pro early access
+
+Pro early access gets you the beta's Discord channels without an invite.
+
+1. Sign in at account.tablepro.app with the account you bought Pro on.
+2. Under OSMates, click **Join on Discord**. The email you got after buying links the same page.
+3. In Discord, click **Authorize**. You join the server with the OSMates Beta role, and [osmates.com/beta](https://osmates.com/beta) opens.
+
+If the page shows **Accept the rules in Discord**, accept them as with an invite. Each TablePro Account joins with one Discord account. To move to another, email support@osmates.com.
+
 ## Get beta updates
 
 Updates come in OSMates by themselves, with nothing to connect. A beta gets each beta after it, as [Choose beta versions](update.md#choose-beta-versions) explains.
@@ -25,7 +35,7 @@ On a Mac you connected, Beta Updates can say "Can't check your beta access right
 
 ## Talk to the team
 
-Testers report problems in the `#osmates-feedback` forum on Discord, and each new version is announced in `#osmates-releases`. With Pro early access and no invite, email support@osmates.com instead. [Report a problem](report-a-problem.md) explains both.
+Report problems in the `#osmates-feedback` forum on Discord, and read each new version's announcement in `#osmates-releases`. Your invite or **Join on Discord** gives you both channels. To report by email instead, write to support@osmates.com. [Report a problem](report-a-problem.md) explains both.
 
 ## Editions during the beta
 
