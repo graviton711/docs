@@ -14,7 +14,7 @@ osmates vm info dev
 
 ## Put machines on a shared or host-only network
 
-A new machine has its own NAT network, with IPv6 when your Mac has it. It reaches your Mac and the internet, and nothing else reaches it.
+A new machine has its own NAT network. It reaches your Mac and the internet, and nothing else reaches it. It has IPv6 when your Mac has it, except Ubuntu 26.04 LTS Desktop, which has IPv4 only.
 
 1. Shut down the machine.
 2. Choose **Machine > Machine Settings**, then click **Network**.

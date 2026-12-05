@@ -47,7 +47,7 @@ printf '%s' ':rosetta:M::\x7fELF\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00
 
 Secure Boot needs Apple Virtualization and macOS 27 or later on your Mac. The OSMates engine has none for Linux, so a desktop has it only when you create it on Apple Virtualization.
 
-On Apple Virtualization, Debian 13, Debian 13 Desktop, and Ubuntu 26.04 start with Secure Boot on, as does any image with a boot loader Microsoft signed in 2011. Fedora 44's loader has only Microsoft's 2023 signature, so Fedora 44 starts with Secure Boot off and can't start with it on.
+On Apple Virtualization, Debian 13, Ubuntu 26.04, and their desktops start with Secure Boot on, as does any image with a boot loader Microsoft signed in 2011. Fedora 44's loader has only Microsoft's 2023 signature, so Fedora 44 starts with Secure Boot off and can't start with it on.
 
 On macOS 26, new machines start with it off. A machine made with it on a Mac with macOS 27 starts only once you turn it off, and its firmware keeps checking signatures until the machine starts on a Mac with macOS 27 again.
 

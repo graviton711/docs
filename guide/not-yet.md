@@ -21,7 +21,7 @@ A problem with a workaround is in [Fix a known problem](known-issues.md). What d
 
 - Linux shares only plain text with your Mac's clipboard. See [Share the clipboard](files.md#share-the-clipboard).
 - You can't drag files onto or out of a Linux machine's window. Use a [shared folder](files.md#share-a-folder-of-your-mac) instead.
-- The ready-made desktops are Debian 13 with Xfce, Omarchy with Hyprland, and Fedora Workstation with GNOME from its ISO. Another desktop needs [your own user-data](linux.md#add-your-own-user-data).
+- The ready-made desktops are Ubuntu 26.04 LTS with GNOME, Debian 13 with Xfce, Omarchy with Hyprland, and Fedora Workstation with GNOME from its ISO. Another desktop needs [your own user-data](linux.md#add-your-own-user-data).
 - Omarchy, and Ubuntu Server and Fedora Server from their ISOs, take no user-data.
 
 ## Network
