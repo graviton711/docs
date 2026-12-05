@@ -6,24 +6,28 @@ Tell the OSMates team about a problem, and send its logs privately.
 
 Look for your symptom in [Fix a known problem](known-issues.md) and [What isn't supported yet](not-yet.md). Each known problem has a workaround, or says there's none yet.
 
-## Post in the feedback forum
+## Open an issue on GitHub
 
-During the beta, report problems in the `#osmates-feedback` forum on Discord. An invite, or [Join on Discord](beta.md#join-with-pro-early-access) after you buy Pro early access, gives you its channels.
+For a bug you can repeat, or a feature you'd like, search the [open issues](https://github.com/osmates/osmates/issues). Then [open one](https://github.com/osmates/osmates/issues/new/choose) and fill in its form. Anyone can read an issue, so leave out names, addresses, and anything from your machines you wouldn't post.
 
-1. In Discord, open `#osmates-feedback`.
-2. Start a new post, one per problem.
+Crash reports reach the team without an issue once you turn on [Send crash reports](diagnostics.md#send-crash-reports-and-usage-statistics).
+
+## Post in Discord
+
+For a question, an idea, or a problem you can't pin down, post in `#osmates-feedback` on Discord.
+
+1. Join the OSMates server from [osmates.com/discord](https://osmates.com/discord).
+2. Open `#osmates-feedback` and start a post, one per problem.
 3. Pick a tag, then fill in the template from the forum's guidelines.
-
-Crash reports reach the team without a post once you turn on [Send crash reports](diagnostics.md#send-crash-reports-and-usage-statistics).
 
 ## Email the team
 
-If you'd rather not use Discord, email [support@osmates.com](mailto:support@osmates.com). Say what you did, what happened, and which versions of OSMates and macOS you run.
+If you'd rather not post in public, email [support@osmates.com](mailto:support@osmates.com). Say what you did, what happened, and which versions of OSMates and macOS you run.
 
 ## Send diagnostics privately
 
-Never attach a diagnostics archive to a forum post: every tester can read the forum. [Collect the archive](diagnostics.md) and [check it](diagnostics.md#check-the-archive-before-you-send-it), then keep it. When the team asks for it, send it privately, as the forum's guidelines explain or in a reply to the team's email.
+Never attach a diagnostics archive to an issue or a Discord post: anyone can read both. [Collect the archive](diagnostics.md) and [check it](diagnostics.md#check-the-archive-before-you-send-it), then keep it. When the team asks for it, send it by email.
 
 ## Report a security issue
 
-Email a vulnerability to [security@osmates.com](mailto:security@osmates.com), never to the forum. Say what an attacker gains and the steps that show it. Keep the details private until the fix ships.
+Report a vulnerability privately, never in an issue or on Discord. Click **Report a vulnerability** on the repository's [Security tab](https://github.com/osmates/osmates/security), or email [security@osmates.com](mailto:security@osmates.com). Say what an attacker gains and the steps that show it, and keep the details private until the fix ships.

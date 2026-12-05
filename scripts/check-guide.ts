@@ -287,7 +287,7 @@ function schemas(reference: Reference): Set<string> {
 }
 
 // The site's own pages, outside /docs, /changelog and /schemas.
-const SITE_PAGES = new Set(["download", "privacy", "terms", "refund", "beta", "pricing", "trademarks"]);
+const SITE_PAGES = new Set(["download", "discord", "privacy", "terms", "refund", "pricing", "trademarks"]);
 
 // The app's docs/reference files the site serves under /reference.
 const REFERENCE_FILES = new Set(["api.json", "managed-preferences.json", "managed-preferences.mobileconfig"]);

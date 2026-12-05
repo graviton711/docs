@@ -30,10 +30,9 @@ jobs:
         with:
           node-version: '26'
 
-      # osmates/osmates is private: APP_TOKEN reads its contents.
       - name: Copy the reference from the app's main
         env:
-          GH_TOKEN: ${{ secrets.APP_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: node scripts/update-reference.ts --commit main --out "$RUNNER_TEMP/reference"
 
       - name: Check the guide

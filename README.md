@@ -26,6 +26,11 @@ npm run check
 | `check:links` | Links between pages, their anchors, and images, offline |
 | `test` | The guide check's own tests |
 
+## Contribute
+
+Each page on osmates.com/docs has Edit on GitHub, which opens its file here. [Contribute to OSMates](guide/contribute.md)
+says where bugs, questions, and changes go.
+
 ## Update the reference
 
 `reference/` is a copy of the app's `docs/reference` at the commit `reference/reference.lock.json` names. To copy it
