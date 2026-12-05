@@ -80,7 +80,7 @@ rule slogan prose "" "(${L}|[[:space:]])([A-Z][[:alnum:]']*( [[:alnum:]']+)?\. )
 rule exclamation prose "" "${L}.*[[:alnum:]]!([[:space:]]|$)"
 rule spaced-hyphen prose "" "${L}.*[[:alnum:],] - [[:alnum:]]"
 rule term plain "" "${W}(VMs?|own engine|Virtualization\.framework|Virtualization framework|osmatesd|[Dd]aemon)${Z}" "VM Generation ID"
-rule virtual-machine plain -i "${W}virtual machines?${Z}" '^([^:]*/)?(index|engines)\.md:'
+rule virtual-machine plain -i "${W}virtual machines?${Z}" '^([^:]*/)?(index|engines|architecture)\.md:'
 
 if ((hits > 0)); then
     echo "check-style: $hits hits" >&2

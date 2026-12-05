@@ -40,6 +40,10 @@
     "pages": ["known-issues", "report-a-problem", "diagnostics", "not-yet", "faq"]
   },
   {
+    "title": "Open source",
+    "pages": ["build-from-source", "contribute", "architecture"]
+  },
+  {
     "title": "Reference",
     "pages": ["engines", "api", "agent-tools"]
   }

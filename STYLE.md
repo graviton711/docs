@@ -9,9 +9,12 @@ How to write a page in `guide/`. `scripts/check-style.sh` finds what a search ca
 - Link another page by its file, such as `known-issues.md#...`. Link the site's own pages absolutely, such as
   `https://osmates.com/docs/cli/vm/create` and `https://osmates.com/docs/mcp/vm_exec`, and a file of the app by its
   URL on GitHub: `https://github.com/osmates/osmates/blob/main/<path>`. The site serves the app's `api.json` and
-  managed preferences files under `https://osmates.com/reference/`: link those there.
-- Say each fact once, on the page that owns the topic, and link to it elsewhere. Keep a page to what a reader can act
-  on, not how the app works inside. Check every fact against the app's source, not against another page.
+  managed preferences files under `https://osmates.com/reference/`: link those there. Link the Discord server as
+  `https://osmates.com/discord`.
+- Say each fact once, on the page that owns the topic, and link to it elsewhere. Check every fact against the app's
+  source, not against another page.
+- Keep a page to what a reader can act on, not how the app works inside. `architecture.md` is the exception: it shows
+  contributors how the parts fit.
 - Keep a page's file name and the headings other pages link to. Check `x.md#anchor` links when you rename a heading.
 - A known issue with an effect users see has a section in `known-issues.md`, which ends with "Workaround: ..." or
   "No workaround yet.". The pull request that finds it adds the section, and the one that fixes it removes it.
@@ -113,7 +116,7 @@ How to write a page in `guide/`. `scripts/check-style.sh` finds what a search ca
 | guest | guest OS | The system inside a machine. |
 | guest agent | the agent, OSMates Agent | OSMates Agent only as the app's name in macOS privacy settings. |
 | AI agent | agent, on first mention | Then "agent", except on a page that also has the guest agent. |
-| the OSMates engine | OSMates' own engine, Hypervisor.framework | Runs Windows, FreeBSD, and the Linux machines created on it. |
+| the OSMates engine | OSMates' own engine, Hypervisor.framework | Runs Windows, FreeBSD, and the Linux machines created on it. `architecture.md` names Apple's Hypervisor framework once, as what it's built on. |
 | Apple Virtualization | Virtualization.framework, Apple's Virtualization framework | Runs macOS and Linux. |
 | background service | osmatesd, the daemon | `osmatesd` only in code and logs. |
 | revert | restore, roll back, go back | To a snapshot, as **Revert** says. |

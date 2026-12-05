@@ -17,6 +17,10 @@ OSMates runs Linux, Windows, macOS, and FreeBSD machines on your Mac, for you an
 
 [Connect an agent](agents.md) to OSMates, then [control what it can do](agent-access.md). The [MCP tools reference](https://osmates.com/docs/mcp) lists what an agent can call.
 
+## Build and contribute
+
+OSMates is open source under the MIT License, at [osmates/osmates](https://github.com/osmates/osmates). [Build it from source](build-from-source.md), read [how it's built](architecture.md), or [contribute](contribute.md).
+
 ## Words in this guide
 
 A machine is a virtual computer on your Mac, and commands call it `vm`. The guest is the system inside it.
