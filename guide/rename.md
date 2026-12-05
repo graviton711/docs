@@ -4,7 +4,7 @@ Each machine has a name you choose and a host name for ssh and its guest, and yo
 
 ## Names and host names
 
-The name is what the library, window titles, and menus show, such as Build Server or Máy ảo của Đạt. It has up to 64 characters in any script, without a slash or a colon.
+The name is what the library, window titles, and menus show, such as Build Server or Máy ảo của tôi. It has up to 64 characters in any script, without a slash or a colon.
 
 The host name is the machine's name in ssh and, in Linux, the guest's own, such as `build-server`. It has lowercase letters, digits, and hyphens. New Machine makes it from the name, and its **Host Name** field takes another before you click **Create**.
 
