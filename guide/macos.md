@@ -39,6 +39,20 @@ A macOS 27 machine needs macOS 26.6 or later on your Mac. On macOS 26.4 or 26.5,
 
 Apple allows two running macOS machines, counting every app on your Mac. A stopped machine with an open window doesn't count. A third start [waits or is refused](power.md#start-a-machine).
 
+## Start in macOS Recovery
+
+macOS Recovery has Disk Utility, Reinstall macOS, and Terminal. A shut-down machine starts there once, and its next start boots macOS.
+
+1. Select the machine in the library.
+2. Hold Option, then choose **Machine > Start in Recovery**.
+3. In the machine's window, click **Options**, then click **Continue**.
+
+```sh
+osmates vm start dev --recovery
+```
+
+To leave, choose **Apple menu > Shut Down** in the machine. macOS Recovery ignores **Machine > Shut Down**, which turns the machine off after 30 seconds. The guest agent doesn't run there, so AI agents use only the screen and input. A suspended machine starts there only after `osmates vm stop dev --discard` discards its saved memory.
+
 ## Let agents read the controls
 
 1. In the machine, choose **Apple menu > System Settings**, then click **Privacy & Security** in the sidebar.
