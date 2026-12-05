@@ -14,6 +14,10 @@ No, every machine runs an Arm64 system. Windows 11 for Arm runs x64 programs its
 
 The OSMates engine runs Windows, FreeBSD, Linux desktops, and Linux from an ISO. Apple Virtualization runs macOS and Linux servers. A Linux desktop, Linux from an ISO, or a server from the library can run on the other engine when you choose it at creation. See [What each system supports](engines.md).
 
+## Does OSMates use QEMU?
+
+No. Machines run on the OSMates engine or on Apple Virtualization, and neither runs or includes QEMU. [Architecture and engines](architecture.md) explains both.
+
 ## Does Windows get 3D?
 
 Yes, but [drawn in software](windows-use.md#use-3d-graphics), without your Mac's GPU.
@@ -46,9 +50,9 @@ Yes, with an [activation file](account.md#activate-a-mac-without-internet) made 
 
 Releases dated within your year keep Pro for good. A later one runs as Free unless you [renewed](editions.md#pros-year-of-updates) before it came out.
 
-## Can I build OSMates from source?
+## Is OSMates open source?
 
-Yes, under the MIT License. A build from source can't sign in, so it [runs Free from 1.0](beta.md#editions-during-the-beta). To share a rebuilt app, give it its own name and icon, as the [trademark policy](https://osmates.com/trademarks) explains.
+Yes, under the MIT License, at [osmates/osmates](https://github.com/osmates/osmates). Pro and Team come from a private package that only the official app carries, so a [build from source](build-from-source.md) runs as Free from 1.0. To share a rebuilt app, give it its own name and icon, as the [trademark policy](https://osmates.com/trademarks) explains.
 
 ## Can I use my machines from another device?
 
@@ -56,4 +60,4 @@ Yes. [Another Mac](remote.md) opens them in its own windows, and a [phone or bro
 
 ## What does OSMates collect?
 
-Update checks send your IP address and app version to downloads.osmates.com. A [signed-in Mac](account.md#what-a-signed-in-mac-sends) checks its account once a day. Crash reports and usage statistics stay off until you [turn them on](diagnostics.md#send-crash-reports-and-usage-statistics).
+Update checks send your IP address and app version to downloads.osmates.com and GitHub. A [signed-in Mac](account.md#what-a-signed-in-mac-sends) checks its account once a day. Crash reports and usage statistics stay off until you [turn them on](diagnostics.md#send-crash-reports-and-usage-statistics).

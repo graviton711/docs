@@ -12,6 +12,8 @@ Free, Pro, and Team differ in who may use them and what they unlock, and only Pr
 
 Prices are at https://osmates.com/pricing. Until OSMates 1.0, Pro is sold as early access. Team comes with 1.0. Free runs every system, with snapshots, clones, shared folders, networks, [remote connections](remote.md), and agents over the command line and MCP.
 
+These are the official app's editions. A [build from source](build-from-source.md#limits) has no account, and runs as Free from 1.0.
+
 ## What Pro adds
 
 - More than two machines at once. In Free, a third machine can wait for one to stop.
