@@ -2,8 +2,6 @@
 
 GitHub Actions and GitLab CI jobs run in fresh clones of a Linux, Windows, or macOS template, one clone per job.
 
-Requires [OSMates Pro](editions.md#what-pro-adds).
-
 ## Prepare a template for GitHub
 
 1. Set up a machine with the tools your jobs need, such as git.

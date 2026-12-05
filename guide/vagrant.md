@@ -46,7 +46,7 @@ config.vm.provider :osmates do |osmates|
 end
 ```
 
-The [plugin's README](https://github.com/osmates/osmates/blob/main/integrations/vagrant/README.md) lists every setting. To wait when your edition runs no more machines at once, set `osmates.queue = true`.
+The [plugin's README](https://github.com/osmates/osmates/blob/main/integrations/vagrant/README.md) lists every setting. To wait while two macOS machines run, set `osmates.queue = true`.
 
 ## Reach macOS and Windows guests
 

@@ -28,7 +28,7 @@ Yes, [one for each machine](windows.md#activate-windows), clones included.
 
 ## How many machines can run at once?
 
-Two in Free, and any number in [Pro and Team](editions.md). Apple allows only [two macOS machines](macos.md#run-two-macos-machines-at-once) at once.
+Any number, in every edition. Apple allows only [two macOS machines](macos.md#run-two-macos-machines-at-once) at once.
 
 ## Can I use Free at work?
 

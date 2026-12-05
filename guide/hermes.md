@@ -35,7 +35,7 @@ These settings are under `plugins.entries.osmates.settings`:
 | `machine` | The machine or template each task clones. Empty clones the [template for agents](templates.md#the-template-for-agents) |
 | `snapshot` | A snapshot of that machine to clone instead |
 | `user` | The guest account that runs commands. Empty runs them as root |
-| `sandbox` | `true` makes each clone an [agent sandbox](agent-sandbox.md), which requires OSMates Pro |
+| `sandbox` | `true` makes each clone an [agent sandbox](agent-sandbox.md) |
 
 ## Allow Hermes before an unattended run
 
