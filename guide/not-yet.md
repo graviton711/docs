@@ -10,7 +10,7 @@ A problem with a workaround is in [Fix a known problem](known-issues.md). What d
 - Windows draws only its first display, the one its virtio-win display driver drives.
 - Windows and Linux show no HDR. Their display drivers draw 8-bit color only.
 - Linux with [3D acceleration](linux-graphics.md#limits) on can't suspend or keep memory in a snapshot.
-- Xfce, and GNOME without 3D acceleration, don't follow [Retina](linux-graphics.md#draw-sharp-on-a-retina-screen).
+- Xfce, and GNOME on Apple Virtualization without 3D acceleration, don't follow [Retina](linux-graphics.md#draw-sharp-on-a-retina-screen).
 
 ## Windows
 
