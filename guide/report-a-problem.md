@@ -8,7 +8,7 @@ Look for your symptom in [Fix a known problem](known-issues.md) and [What isn't 
 
 ## Post in the feedback forum
 
-During the beta, testers report problems in the `#osmates-feedback` forum on Discord, in the channels their invite gave them.
+During the beta, report problems in the `#osmates-feedback` forum on Discord. An invite, or [Join on Discord](beta.md#join-with-pro-early-access) after you buy Pro early access, gives you its channels.
 
 1. In Discord, open `#osmates-feedback`.
 2. Start a new post, one per problem.
@@ -18,7 +18,7 @@ Crash reports reach the team without a post once you turn on [Send crash reports
 
 ## Email the team
 
-If you bought Pro early access and have no invite, email [support@osmates.com](mailto:support@osmates.com). Say what you did, what happened, and which versions of OSMates and macOS you run.
+If you'd rather not use Discord, email [support@osmates.com](mailto:support@osmates.com). Say what you did, what happened, and which versions of OSMates and macOS you run.
 
 ## Send diagnostics privately
 
