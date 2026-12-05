@@ -23,6 +23,14 @@ In a macOS 27 machine, iCloud Private Relay is reported to show websites your Ma
 
 No workaround yet.
 
+## Windows ISO is refused on macOS 26
+
+On a Mac with macOS 26, OSMates 0.2.0 can't create a Windows machine. After it copies the ISO, creation fails with "`<file>` is not Microsoft's ISO image of Windows: it has no UDF volume." The ISO is fine. The cause is an [OSMates bug](https://github.com/osmates/osmates/issues/417).
+
+The next beta fixes it. macOS 27 isn't affected.
+
+No workaround yet.
+
 ## Smart App Control blocks the Windows guest agent
 
 Smart App Control can block the Windows guest agent, which isn't signed.
