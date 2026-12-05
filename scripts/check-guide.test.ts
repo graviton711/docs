@@ -141,6 +141,7 @@ test("site links resolve to the site's pages", () => {
     ["https://osmates.com/discord", null],
     ["https://osmates.com/trademarks", null],
     ["https://osmates.com/terms#license", null],
+    ["https://osmates.com/beta", "no page /beta"],
     ["https://osmates.com/beta/files", "no page /beta/files"],
     ["https://osmates.com/nope", "no page /nope"],
     ["https://osmates.com/docs/cli", null],
