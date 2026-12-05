@@ -22,7 +22,13 @@ Drag the window's edge to change the guest's resolution, if the guest supports i
 
 To fill the screen, choose **View > Enter Full Screen**. The toolbar stays unless you turn off **View > Always Show Toolbar in Full Screen**. While the keyboard is captured, release it to reach the menu bar and Dock.
 
-When you unplug a display, the window moves to another one and shrinks to fit. The machine keeps its resolution until you resize the window, or takes the new screen's size in full screen.
+When you unplug a screen, the window moves to another one and shrinks to fit. The machine keeps its resolution until you resize the window, or takes the new screen's size in full screen.
+
+A Linux machine's other displays open in windows of their own, and each sets its display's resolution the same way, as [Size each display](linux-graphics.md#size-each-display) explains. Each of these windows opens on the screen it was last on. When you plug that screen in again, the window goes back to it, unless you moved the window meanwhile.
+
+## Use the pointer
+
+Over a Linux machine's display on the OSMates engine, your Mac's pointer takes the shape of the guest's pointer, such as an arrow or a text cursor. It moves with your hand at once. While an agent drives the machine, your Mac's arrow shows and the guest draws its own pointer. Omarchy draws its own pointer too, and your Mac's pointer hides over its display.
 
 ## Capture the pointer for games
 
@@ -64,4 +70,4 @@ osmates vm exec dev -- lsblk -f
 osmates vm exec dev -- mount -o ro /dev/sda /mnt
 ```
 
-A Linux machine without a display that started without a disc must shut down before you insert one. Linux and macOS machines need the image on your Mac's own disk, not an external drive.
+On Apple Virtualization, a disc must be on the same drive as the machine, and a Linux machine without a display that started without a disc must shut down before you insert one. On the OSMates engine, a disc can be on any drive.
