@@ -86,6 +86,21 @@ With [3D acceleration](linux-graphics.md) on, a Linux desktop learns the display
 
 Workaround: set the scale in the desktop's display settings, or resize the window.
 
+## Linux desktop shows an extra display
+
+On the OSMates engine, GNOME, KDE Plasma, and Hyprland list the firmware's 800 by 600 screen as one more display, named Unknown. No window shows it, but apps can open on it, and windows from a display you remove can move to it. At the GNOME login screen, a click lands to the right of the pointer.
+
+Workaround: turn the display off in the desktop.
+
+- On Omarchy, add this line to `~/.config/hypr/monitors.lua`, then restart the machine:
+
+  ```lua
+  hl.monitor({ output = "Unknown-1", disabled = true })
+  ```
+
+- On KDE Plasma, run `kscreen-doctor output.Unknown-1.disable` in a terminal. Plasma keeps this for the current number of displays, so run it again after you change the number.
+- GNOME has no workaround yet.
+
 ## Fedora Workstation's creation fails with 3D acceleration on
 
 With 3D acceleration turned on in New Machine or with `--3d`, Fedora Workstation's creation doesn't finish. On Apple Virtualization the installer stops soon after it starts. On the OSMates engine the creation fails after the installation.
