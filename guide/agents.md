@@ -4,6 +4,8 @@ Register OSMates with an AI agent so it can run programs and use a machine's des
 
 ## Register OSMates with your agent
 
+The welcome window's Connect Your AI Agents page lists the clients found on this Mac. Connect there opens the sheet that steps 3 to 5 describe. To connect a client later:
+
 1. Choose **OSMates > Settings**, then click **Agents** in the sidebar.
 2. Under **On This Mac**, click **Connect** next to your client.
 3. Choose the agent's tools next to **Tools**. See [Pick a profile](#pick-a-profile).

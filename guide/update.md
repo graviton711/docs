@@ -16,7 +16,7 @@ Choose **OSMates > Settings**, then click **Updates** in the sidebar.
 
 | Switch | Default | When on |
 |---|---|---|
-| Check for updates automatically | On once the welcome window opens | OSMates checks once a day |
+| Check for updates automatically | On once the welcome window shows Help Improve OSMates or its last page | OSMates checks once a day |
 | Download and install updates automatically | Off | OSMates downloads an update and installs it when you quit |
 
 To check now, click **Check Now**. Last checked shows when the last check ran.

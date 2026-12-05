@@ -4,7 +4,7 @@ OSMates downloads Linux, macOS, and FreeBSD for you. Windows needs an ISO you [g
 
 ## Choose a system
 
-If you're not sure, choose Debian. At 303 MB it's the smallest download.
+The welcome window creates your first machine from what you use OSMates for, as [Set up OSMates](welcome.md#create-your-first-machine) explains. For each machine after that, choose a system here. Debian, at 303 MB, is the smallest download.
 
 | System | You need | Guide |
 |---|---|---|
