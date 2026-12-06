@@ -68,6 +68,8 @@ To list each managed key with its value:
 osmates policy
 ```
 
+To collect each Mac's machines in your MDM, see [List machines in your MDM inventory](mdm-inventory.md).
+
 ## What people see
 
 A request a key forbids fails and names the key, in the app, in Terminal, and for agents.
