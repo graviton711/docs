@@ -29,7 +29,7 @@ The download starts on this page, and you answer the pages after it meanwhile. A
 
 | System | Choice |
 |---|---|
-| Linux | A desktop from **Desktop**. Ubuntu 26.04 LTS Desktop is selected, and Debian 13 Desktop is the smallest download. [Choose a desktop](linux-desktop.md#choose-a-desktop) compares them. |
+| Linux | A desktop from **Desktop**. **Ubuntu 26.04 LTS with GNOME** is selected, and **Debian 13 with Xfce** is the smallest download. [Choose a desktop](linux-desktop.md#choose-a-desktop) compares them. |
 | Windows 11 | Click **Choose ISO** and select [Microsoft's ISO for Arm](requirements.md#get-an-installation-file), or drag the ISO to the page. |
 | macOS | Apple's newest version for your Mac. Until your Mac has macOS 27, you [finish Setup Assistant yourself](macos.md#set-up-macos-yourself). On macOS 26.4 or 26.5, a macOS 27 machine can't be created: update your Mac, or click **Other Systems** for an IPSW of macOS 26. |
 
