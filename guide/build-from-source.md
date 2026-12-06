@@ -48,7 +48,7 @@ The MIT License covers the code, not the OSMates name or icon. A build you give 
 
 - A build of your own can't run machines. Its programs lack the virtualization and hypervisor entitlements, and only the OSMates team can sign the worker for now. [Signing](https://github.com/osmates/osmates/blob/main/docs/development/setup.md#signing) says what's missing.
 - A build from source has no account sign-in, and never checks for updates.
-- Pro is a private package that only the official app carries. Without it, a build runs everything before OSMates 1.0, and runs as Free from 1.0.
+- The account sign-in is a private package that only the official app carries. Without it, a build runs everything before OSMates 1.0, and runs as Free from 1.0.
 
 ## If a build fails
 

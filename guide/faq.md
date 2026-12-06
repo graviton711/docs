@@ -30,9 +30,9 @@ Yes, [one for each machine](windows.md#activate-windows), clones included.
 
 Two in Free, and any number in [Pro and Team](editions.md). Apple allows only [two macOS machines](macos.md#run-two-macos-machines-at-once) at once.
 
-## Which plan do I need for work?
+## Can I use Free at work?
 
-Pro for one person, or Team for an organization. [Choose an edition](editions.md#who-needs-which) lists who Free covers.
+Yes. Free is for any use, at a company of any size. [Pro and Team](editions.md) add features.
 
 ## Does Free need an account?
 
@@ -52,7 +52,7 @@ Releases dated within your year keep Pro for good. A later one runs as Free unle
 
 ## Is OSMates open source?
 
-Yes, under the MIT License, at [osmates/osmates](https://github.com/osmates/osmates). Pro and Team come from a private package that only the official app carries, so a [build from source](build-from-source.md) runs as Free from 1.0. To share a rebuilt app, give it its own name and icon, as the [trademark policy](https://osmates.com/trademarks) explains.
+Yes, under the MIT License, at [osmates/osmates](https://github.com/osmates/osmates), Pro's features included. Only the account sign-in comes from a private package that the official app carries, so a [build from source](build-from-source.md) runs as Free from 1.0. To share a rebuilt app, give it its own name and icon, as the [trademark policy](https://osmates.com/trademarks) explains.
 
 ## Can I use my machines from another device?
 

@@ -1,16 +1,16 @@
 # Choose an edition
 
-Free, Pro, and Team differ in who may use them and what they unlock, and only Pro and Team need an account.
+Every edition is for any use, at work too. Pro and Team add features, and need an account.
 
-## Who needs which
+## The editions
 
 | Edition | Who it's for | Machines at once |
 |---|---|---|
-| Free | Personal use, learning and teaching, unpaid open-source work, non-profits, public or non-profit schools | 2 |
-| Pro | Work use, by one person on up to 3 Macs | Any number |
-| Team | Work use in an organization, with Pro for each named seat on up to 3 Macs | Any number |
+| Free | Anyone, for any use, at an organization of any size | 2 |
+| Pro | One person, on up to 3 Macs | Any number |
+| Team | An organization, with Pro for each named seat on up to 3 Macs | Any number |
 
-Prices are at https://osmates.com/pricing. Until OSMates 1.0, Pro is sold as early access. Team comes with 1.0. Free runs every system, with snapshots, clones, shared folders, networks, [remote connections](remote.md), and agents over the command line and MCP.
+Prices are at https://osmates.com/pricing. Until OSMates 1.0, Pro is sold as early access. Team comes with 1.0. Free runs every system, with snapshots, clones, shared folders, networks, [remote connections](remote.md), agents over the command line and MCP, and [organization policy](organization-policy.md) from your MDM.
 
 These are the official app's editions. A [build from source](build-from-source.md#limits) has no account, and runs as Free from 1.0.
 
@@ -33,7 +33,6 @@ These are the official app's editions. A [build from source](build-from-source.m
 - Everything in Pro, for each named seat.
 - [Audit export](audit-export.md) to your log collector.
 - [Your team's images](registries.md#make-a-machine-from-your-teams-image) in New Machine.
-- [Organization policy](organization-policy.md). Its keys apply in every edition, so a Free Mac follows them too.
 
 ## See your edition
 
