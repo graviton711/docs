@@ -29,13 +29,12 @@ A desktop keeps its engine. One made on Apple Virtualization starts on the softw
 2. Select **Ubuntu 26.04 LTS Desktop**, **Debian 13 Desktop**, **Omarchy**, or **Fedora Workstation 44 (ISO)**, then click **Continue**.
 3. Enter a name. Under **Account**, enter the password twice.
 4. To run it on Apple Virtualization, set **Engine** to **Apple Virtualization**.
-5. Click **Create**, then start the machine when creation finishes.
+5. Click **Create**. The desktop starts with its window open once it's made.
 
-To create and start an Ubuntu desktop in Terminal, pipe the password in:
+To create an Ubuntu desktop in Terminal and start it once it's made, pipe the password in:
 
 ```sh
-printf '%s\n' "$PASSWORD" | osmates vm create desk --image ubuntu-26.04-desktop --password-stdin
-osmates vm start desk
+printf '%s\n' "$PASSWORD" | osmates vm create desk --image ubuntu-26.04-desktop --password-stdin --start
 ```
 
 OSMates sends the guest a hash of the password and keeps neither. Add `--engine virtualization` for Apple Virtualization. For a second desktop with the same setup and password, clone the first with `osmates vm clone desk desk-2`. The clone keeps the engine and doesn't install the desktop again.
