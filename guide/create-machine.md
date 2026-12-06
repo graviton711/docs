@@ -29,7 +29,7 @@ Machines you [made into templates](templates.md) are listed first. To bring a ma
 
 ![New Machine listing Linux systems, each with its download size](../images/create-machine-systems.png)
 
-The machine appears in the library while it downloads and installs, then starts with its window open, even if you quit OSMates. To leave it stopped, uncheck **Start when ready** before you click **Create**. While two machines run on OSMates Free, it [waits for one to stop](power.md#start-a-machine).
+The machine appears in the library while it downloads and installs, then starts with its window open, even if you quit OSMates. To leave it stopped, uncheck **Start when ready** before you click **Create**. A new macOS machine made while [two macOS machines](macos.md#run-two-macos-machines-at-once) run waits to start until one stops.
 
 Linux and FreeBSD machines take your keys from `~/.ssh` for SSH, and a Linux server's password is optional. A machine keeps its engine, as [What each system supports](engines.md#choose-an-engine-for-linux) explains.
 
