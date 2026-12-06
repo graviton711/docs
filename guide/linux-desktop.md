@@ -1,16 +1,17 @@
 # Create a Linux desktop
 
-Debian 13 Desktop, Omarchy, and Fedora Workstation run a Linux desktop in the machine's window.
+Ubuntu, Debian, Omarchy, and Fedora Workstation run a Linux desktop in the machine's window.
 
 ## Choose a desktop
 
 | New Machine | Desktop | `--image` | Download |
 |---|---|---|---|
+| Ubuntu 26.04 LTS Desktop | GNOME on Wayland, with Firefox | `ubuntu-26.04-desktop` | 928 MB, then 1.7 GB of packages |
 | Debian 13 Desktop | Xfce on X11, with Firefox ESR | `debian-13-desktop` | 303 MB, then 331 MB of packages |
 | Omarchy | Hyprland on Arch Linux | `omarchy` | 6.1 GB |
 | Fedora Workstation 44 (ISO) | GNOME | `fedora-44-workstation-iso` | 1.2 GB, then packages from Fedora's mirrors |
 
-Debian and Fedora install from the network: Debian in a few minutes, and Fedora in up to an hour on a slow mirror. Omarchy installs a minute or two after its download.
+Ubuntu, Debian, and Fedora install from the network: Ubuntu in about 20 minutes, Debian in about 10, and Fedora in up to an hour on a slow mirror. Ubuntu's packages include Firefox's snaps from the Snap Store, and Software Updater may offer updates when you first sign in. Omarchy installs a minute or two after its download.
 
 OSMates checks each download against the vendor's checksum, and later machines reuse it. For Omarchy, a volume other than the image cache's needs room for a 6.1 GB copy too.
 
@@ -25,15 +26,15 @@ A desktop keeps its engine. One made on Apple Virtualization starts on the softw
 ## Create the desktop
 
 1. Choose **File > New Machine**.
-2. Select **Debian 13 Desktop**, **Omarchy**, or **Fedora Workstation 44 (ISO)**, then click **Continue**.
+2. Select **Ubuntu 26.04 LTS Desktop**, **Debian 13 Desktop**, **Omarchy**, or **Fedora Workstation 44 (ISO)**, then click **Continue**.
 3. Enter a name. Under **Account**, enter the password twice.
 4. To run it on Apple Virtualization, set **Engine** to **Apple Virtualization**.
 5. Click **Create**, then start the machine when creation finishes.
 
-To create and start a Debian desktop in Terminal, pipe the password in:
+To create and start an Ubuntu desktop in Terminal, pipe the password in:
 
 ```sh
-printf '%s\n' "$PASSWORD" | osmates vm create desk --image debian-13-desktop --password-stdin
+printf '%s\n' "$PASSWORD" | osmates vm create desk --image ubuntu-26.04-desktop --password-stdin
 osmates vm start desk
 ```
 
@@ -51,6 +52,7 @@ A desktop locks only when you lock it, and never sleeps. Your password unlocks i
 
 | Desktop | Lock |
 |---|---|
+| Ubuntu 26.04 LTS Desktop | Super+L |
 | Debian 13 Desktop | Ctrl+Alt+L |
 | Omarchy | Super+Ctrl+L |
 | Fedora Workstation | Super+L |

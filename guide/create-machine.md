@@ -9,7 +9,7 @@ If you're not sure, choose Debian. At 303 MB it's the smallest download.
 | System | You need | Guide |
 |---|---|---|
 | Debian, Ubuntu, Fedora Cloud | Nothing | [Create a Linux server](linux.md) |
-| Debian Desktop, Omarchy, Fedora Workstation | Nothing | [Create a Linux desktop](linux-desktop.md) |
+| Ubuntu Desktop, Debian Desktop, Omarchy, Fedora Workstation | Nothing | [Create a Linux desktop](linux-desktop.md) |
 | Ubuntu Server, Fedora Server, CentOS Stream, openSUSE Leap | Nothing | [Install Linux from an ISO](linux-iso.md) |
 | Another Linux | An Arm64 ISO | [Install Linux from an ISO](linux-iso.md) |
 | Linux from a disk image | An Arm64 qcow2, RAW, or ASIF image | [Create a Linux server](linux.md) |
