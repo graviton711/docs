@@ -46,7 +46,7 @@ On a standard Mac account, panic and memory reports are left out. macOS lets onl
 
 ## Send crash reports and usage statistics
 
-Both are off until you turn them on.
+Both are off until you turn them on. The welcome window's Help Improve OSMates page has the same two choices. To change them later:
 
 1. Choose **OSMates > Settings**, then click **Privacy** in the sidebar.
 2. Turn on **Send crash reports**, **Send usage statistics**, or both.

@@ -1,6 +1,6 @@
 # Install OSMates
 
-Download OSMates, start its background service, and add the `osmates` command to Terminal.
+Download OSMates, open it the first time, start its background service, and add the `osmates` command to Terminal.
 
 Requires macOS 26.4 or later on a Mac with Apple silicon.
 
@@ -14,18 +14,21 @@ The disk image is named `OSMates-<version>.dmg`. Later versions come in the app,
 
 1. Open the disk image. In its window, drag **OSMates** onto **Applications**.
 2. Open OSMates from **Applications**. If you see a warning about an app downloaded from the internet, click **Open**.
-3. In the welcome window, click **Create Debian Machine**, or **Choose Another System** to open [New Machine](create-machine.md).
+3. In the Welcome to OSMates window, choose an answer on each page, as [Set up OSMates](welcome.md) explains.
 
-The Debian machine has no desktop, and you sign in from Terminal with your keys from `~/.ssh`. To open the welcome window again, choose **Help > Welcome to OSMates**.
+The welcome window starts the background service and creates your first machine. The library stays hidden until you finish it. To see the library before that, choose **Window > Library**.
 
 ## Start the background service
 
-The background service keeps machines running after you quit OSMates. If the welcome window shows **Turn On**, click it. If it shows **Open Login Items Settings**:
+The background service runs your machines, so they keep running after you close OSMates' windows or quit it. The welcome window starts it when you click **Continue** on Run Machines in the Background. macOS then lists OSMates in Login Items & Extensions. If a macOS notification about background items appears, it's about OSMates.
+
+If you see **Open Login Items Settings**:
 
 1. Click **Open Login Items Settings**.
-2. Turn on **OSMates**, then return to OSMates.
+2. Under **App Background Activity**, turn on **OSMates**.
+3. Return to OSMates, which goes on by itself once the service runs.
 
-To check the service later, choose **OSMates > Settings**, then click **General** in the sidebar. Status reads On while the service runs.
+To check the service later, choose **OSMates > Settings**, then click **General** in the sidebar. Status reads On while the service runs. If it reads Off, click **Turn On**.
 
 ## Add the command line
 
@@ -68,9 +71,9 @@ rm -rf ~/Library/Application\ Support/OSMates ~/Library/Caches/OSMates
 
 ## If OSMates says to move it
 
-OSMates can't run the background service or install updates from the disk image, or from a temporary copy macOS made.
+OSMates can't run its background service or update itself from its disk image, or from a temporary copy macOS made of it. Before any window opens, OSMates shows an alert about moving it to Applications.
 
-1. Click **Show in Finder**. OSMates quits, and Finder shows it.
+1. Click **Show in Finder**. OSMates quits, and Finder shows the copy to move.
 2. Drag **OSMates** to the **Applications** folder.
 3. Open OSMates from **Applications**.
 

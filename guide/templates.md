@@ -48,7 +48,7 @@ osmates run -- make test
 osmates vm clone scratch --preset agent-sandbox
 ```
 
-The first command that needs it makes the template, `agent-linux`, which adds a minute or two. Until then, an agent's `vm_run` and `vm_clone` without a source fail and say why. To make it ahead of time:
+If you chose Machines for my AI agents or Both in the [welcome window](welcome.md#choose-what-osmates-is-for), it made the template. Otherwise, the first command that needs it makes the template, `agent-linux`, which adds a minute or two. Until then, an agent's `vm_run` and `vm_clone` without a source fail and say why. To make it ahead of time:
 
 ```sh
 osmates vm create agent-linux --image agent-linux

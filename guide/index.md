@@ -6,8 +6,10 @@ OSMates runs Linux, Windows, macOS, and FreeBSD machines on your Mac, for you an
 
 1. Check the [requirements](requirements.md).
 2. [Install OSMates](install.md).
-3. [Create a machine](create-machine.md).
+3. [Set up OSMates](welcome.md) in its welcome window, which creates your first machine.
 4. [Find your way around](app.md).
+
+For each machine after that, see [Create a machine](create-machine.md).
 
 ## Start from Terminal
 

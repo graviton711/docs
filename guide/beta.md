@@ -16,6 +16,8 @@ A beta can also change how machines are stored. Its release notes then say which
 
 Updates come in OSMates by themselves. A beta gets each beta after it, as [Choose beta versions](update.md#choose-beta-versions) explains.
 
+After an update from OSMates 0.2.0 or earlier, the [welcome window](welcome.md#open-the-welcome-window-again) opens once, with only the pages left to do.
+
 ## Editions during the beta
 
 The official app runs Free until you [sign in](account.md). Pro is on sale as early access at [osmates.com/pricing](https://osmates.com/pricing). Early access runs as Pro on every beta until 1.0, and its [year of updates](editions.md#pros-year-of-updates) starts when 1.0 comes out. Team comes with 1.0.
@@ -28,6 +30,6 @@ Join the OSMates [Discord server](https://osmates.com/discord). Each new version
 
 ## If you have OSMates 0.1.0
 
-OSMates 0.1.0 gets updates without a Discord connection. Don't click **Connect** in **Updates** settings or the welcome window: the page it opens is gone.
+OSMates 0.1.0 gets updates without a Discord connection. Don't click **Connect** in its **Updates** settings or its welcome window: the page it opens is gone.
 
 On a Mac you connected, Beta Updates can say "Can't check your beta access right now." Updates still come, and OSMates 0.2.0 removes Beta Updates.

@@ -8,7 +8,7 @@ Your plan is on your TablePro Account, at account.tablepro.app, the account Tabl
 
 ## Sign in
 
-After you buy Pro, sign in with the account you bought it on.
+After you buy Pro, sign in with the account you bought it on. The welcome window's Sign In for OSMates Pro page signs in the same way. To sign in later:
 
 1. Choose **OSMates > Settings**, then click **Account** in the sidebar.
 2. Click **Sign In**.
