@@ -2,8 +2,6 @@
 
 Run work you don't trust, such as code an AI agent downloaded, in a clone that's deleted when it stops.
 
-Requires [OSMates Pro](editions.md#what-pro-adds).
-
 ## Make a sandbox
 
 Sandboxes are made in Terminal or by an AI agent. Clone a machine with the `agent-sandbox` preset, then start it:

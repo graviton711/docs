@@ -1,32 +1,37 @@
 # Choose an edition
 
-Every edition is for any use, at work too. Pro and Team add features, and need an account.
+Every edition is for any use, at work too. Free needs no account. Pro and Team add features, and need one.
 
 ## The editions
 
-| Edition | Who it's for | Machines at once |
+| Edition | Who it's for | Price |
 |---|---|---|
-| Free | Anyone, for any use, at an organization of any size | 2 |
-| Pro | One person, on up to 3 Macs | Any number |
-| Team | An organization, with Pro for each named seat on up to 3 Macs | Any number |
+| Free | Anyone, for any use, at an organization of any size | Free |
+| Pro | One person, on up to 3 Macs | Paid once, with a year of updates |
+| Team | An organization, with Pro for each named seat on up to 3 Macs | Paid a year for each seat |
 
-Prices are at https://osmates.com/pricing. Until OSMates 1.0, Pro is sold as early access. Team comes with 1.0. Free runs every system, with snapshots, clones, shared folders, networks, [remote connections](remote.md), agents over the command line and MCP, and [organization policy](organization-policy.md) from your MDM.
+Prices are at https://osmates.com/pricing. Until OSMates 1.0, Pro is sold as early access. Team comes with 1.0.
 
 These are the official app's editions. A [build from source](build-from-source.md#limits) has no account, and runs as Free from 1.0.
 
+## What Free includes
+
+- Any number of machines at once. Apple allows [two macOS machines](macos.md#run-two-macos-machines-at-once).
+- Every system, with snapshots, clones, shared folders, networks, and [remote connections](remote.md).
+- Agents over the command line and MCP, and [agent sandboxes](agent-sandbox.md).
+- [Making templates](templates.md), the [template for Xcode](macos-xcode.md), and machines from a template.
+- [CI runners](ci-runners.md) for GitHub Actions and GitLab.
+- [Start at Login](power.md#keep-a-machine-running-while-youre-away), which also starts machines again after a power failure, and Keep This Mac Awake While It Runs.
+- [Organization policy](organization-policy.md) from your MDM.
+
 ## What Pro adds
 
-- More than two machines at once. In Free, a third machine can wait for one to stop.
-- Start at Login, which also starts machines again after a power failure.
-- Keep This Mac Awake While It Runs.
+- [Credentials](credentials.md) that stay out of your machines.
+- [Recording export](agent-history.md#export-a-recording) and [agent trajectories](trajectories.md).
+- A [test matrix](matrix.md).
+- [Pushing templates](registries.md) to a registry. Pulling one is in Free.
 - Restart When Not Responding.
 - [Updates finished from Terminal](update.md), with nobody at the Mac.
-- Recording export.
-- [Credentials](credentials.md) that stay out of your machines.
-- [Agent sandboxes](agent-sandbox.md).
-- [Making templates](templates.md). Making machines from a template is in Free.
-- [Pushing templates](registries.md) to a registry. Pulling one is in Free.
-- A [test matrix](matrix.md), [CI runners](ci-runners.md), and [agent trajectories](trajectories.md).
 
 ## What Team adds
 

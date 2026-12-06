@@ -4,8 +4,6 @@ Make new machines that all start from one machine you set up once.
 
 ## Make a template
 
-Requires [OSMates Pro](editions.md#what-pro-adds).
-
 1. Set the machine up the way new machines should start.
 2. Shut it down.
 3. Select it in the library and choose **Machine > Make Template**.

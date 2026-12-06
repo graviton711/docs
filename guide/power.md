@@ -12,7 +12,7 @@ osmates vm start dev
 
 Add `--no-window` to start without a window, where screenshots and input still work. Its Dock icon opens the window later.
 
-[OSMates Free](editions.md) runs two machines at once, and Apple allows [two macOS machines](macos.md#run-two-macos-machines-at-once). A third start offers **Wait to Start**, or waits with `--queue`, until a running machine stops. To leave the queue, click **Cancel Start** or run `osmates vm stop`.
+Apple allows [two macOS machines](macos.md#run-two-macos-machines-at-once) at once. A third macOS start offers **Wait to Start**, or waits with `--queue`, until one stops. To leave the queue, click **Cancel Start** or run `osmates vm stop`.
 
 ## Stop a machine
 
@@ -46,8 +46,6 @@ When your Mac sleeps, running machines pause. They continue when it wakes, with 
 
 ## Keep a machine running while you're away
 
-Requires [OSMates Pro](editions.md#what-pro-adds).
-
 1. Select the machine, choose **Machine > Machine Settings**, then click **Power**.
 2. Turn on the settings you want. If you see **Register**, click it.
 
@@ -56,6 +54,8 @@ Requires [OSMates Pro](editions.md#what-pro-adds).
 | Keep This Mac Awake While It Runs | `--keep-awake` | Keeps your Mac awake. Closing the lid, choosing Sleep, or a low battery still puts it to sleep |
 | Start at Login | `--start-at-login` | Starts the machine without a window when you log in |
 | Restart When Not Responding | `--watchdog` | Restarts the machine when the guest agent doesn't answer for 3 minutes, not counting pauses and sleep |
+
+Restart When Not Responding requires [OSMates Pro](editions.md#what-pro-adds).
 
 At login, machines start one at a time, in name order. OSMates skips one that would leave under 4 GiB of memory, would be a third macOS machine, or failed twice. A notification says why.
 
