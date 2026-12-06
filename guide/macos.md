@@ -51,7 +51,9 @@ macOS Recovery has Disk Utility, Reinstall macOS, and Terminal. A shut-down mach
 osmates vm start dev --recovery
 ```
 
-To leave, choose **Apple menu > Shut Down** in the machine. macOS Recovery ignores **Machine > Shut Down**, which turns the machine off after 30 seconds. The guest agent doesn't run there, so AI agents use only the screen and input. A suspended machine starts there only after `osmates vm stop dev --discard` discards its saved memory.
+To leave, choose **Apple menu > Shut Down** in the machine. macOS Recovery ignores **Machine > Shut Down**, which turns the machine off after 30 seconds. A machine you suspend in macOS Recovery resumes there.
+
+The guest agent doesn't run in macOS Recovery, so AI agents use only the screen and input. A suspended machine starts there only after `osmates vm stop dev --discard` discards its saved memory.
 
 ## Let agents read the controls
 
