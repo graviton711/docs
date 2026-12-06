@@ -22,7 +22,7 @@ If OSMates isn't open, it opens in the background to show the notification. The 
 1. Click **Update** in the library's toolbar, or choose **OSMates > Check for Updates**.
 2. Read the release notes, then click **Install Update**. OSMates relaunches as the new version, and running machines keep running.
 
-Click **Skip This Version** to hide that version everywhere until a newer one comes out.
+Click **Skip This Version** to hide that version until a newer one comes out.
 
 Only the official app checks for updates. It asks downloads.osmates.com, which sends the check on to GitHub, where every release is. A [build from source](build-from-source.md) never checks.
 
